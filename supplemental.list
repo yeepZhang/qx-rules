@@ -46,6 +46,19 @@ host-suffix, claudeusercontent.com, 🤖 AI 服务
 host, http-intake.logs.us5.datadoghq.com, 🤖 AI 服务
 host, o1158394.ingest.us.sentry.io, 🤖 AI 服务
 # category-ai-chat-!cn
+host, openaiapi-site.azureedge.net, 🤖 AI 服务
+host, openaiassets.blob.core.windows.net, 🤖 AI 服务
+host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, 🤖 AI 服务
+host, openaicom.imgix.net, 🤖 AI 服务
+host, openaicomproductionae4b.blob.core.windows.net, 🤖 AI 服务
+host, production-openaicom-storage.azureedge.net, 🤖 AI 服务
+host, ppl-ai-file-upload.s3.amazonaws.com, 🤖 AI 服务
+host, pplx-res.cloudinary.com, 🤖 AI 服务
+host, servd-anthropic-website.b-cdn.net, 🤖 AI 服务
+host, copilot-proxy.githubusercontent.com, 🤖 AI 服务
+host, copilot-workspace.githubnext.com, 🤖 AI 服务
+host, production-copilot-host-westus.webpubsub.azure.com, 🤖 AI 服务
+host, copilotprodattachments.blob.core.windows.net, 🤖 AI 服务
 host, ai.google.dev, 🤖 AI 服务
 host, alkalicore-pa.clients6.google.com, 🤖 AI 服务
 host, alkalimakersuite-pa.clients6.google.com, 🤖 AI 服务
@@ -62,21 +75,8 @@ host, notebooklm-pa.googleapis.com, 🤖 AI 服务
 host, notebooklm.googleapis.com, 🤖 AI 服务
 host, antigravity-pa.googleapis.com, 🤖 AI 服务
 host, antigravity.googleapis.com, 🤖 AI 服务
-host, openaiapi-site.azureedge.net, 🤖 AI 服务
-host, openaiassets.blob.core.windows.net, 🤖 AI 服务
-host, openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net, 🤖 AI 服务
-host, openaicom.imgix.net, 🤖 AI 服务
-host, openaicomproductionae4b.blob.core.windows.net, 🤖 AI 服务
-host, production-openaicom-storage.azureedge.net, 🤖 AI 服务
-host, servd-anthropic-website.b-cdn.net, 🤖 AI 服务
-host, copilot-proxy.githubusercontent.com, 🤖 AI 服务
-host, copilot-workspace.githubnext.com, 🤖 AI 服务
-host, production-copilot-host-westus.webpubsub.azure.com, 🤖 AI 服务
-host, copilotprodattachments.blob.core.windows.net, 🤖 AI 服务
-host, ppl-ai-file-upload.s3.amazonaws.com, 🤖 AI 服务
-host, pplx-res.cloudinary.com, 🤖 AI 服务
-host-suffix, envato.com, 🤖 AI 服务
-host-suffix, youmind.com, 🤖 AI 服务
+host-suffix, chatgpt.com, 🤖 AI 服务
+host-suffix, openai.com, 🤖 AI 服务
 host-suffix, cohere.com, 🤖 AI 服务
 host-suffix, copilot-stg.com, 🤖 AI 服务
 host-suffix, copilot.com, 🤖 AI 服务
@@ -108,9 +108,9 @@ host-suffix, dify.ai, 🤖 AI 服务
 host-suffix, dreamgen.com, 🤖 AI 服务
 host-suffix, duck.ai, 🤖 AI 服务
 host-suffix, h2o.ai, 🤖 AI 服务
-host-suffix, pplx.ai, 🤖 AI 服务
-host-suffix, perplexity.com, 🤖 AI 服务
-host-suffix, perplexity.ai, 🤖 AI 服务
+host-suffix, x.ai, 🤖 AI 服务
+host-suffix, grokipedia.com, 🤖 AI 服务
+host-suffix, grokbot.com, 🤖 AI 服务
 host-suffix, kiro.dev, 🤖 AI 服务
 host-suffix, langchain.com, 🤖 AI 服务
 host-suffix, lmstudio.ai, 🤖 AI 服务
@@ -137,45 +137,71 @@ host-suffix, syntx.ai, 🤖 AI 服务
 host-suffix, talkai.info, 🤖 AI 服务
 host-suffix, tapnow.ai, 🤖 AI 服务
 host-suffix, tripo3d.ai, 🤖 AI 服务
-host-suffix, cerebras.ai, 🤖 AI 服务
-host-suffix, cursor-cdn.com, 🤖 AI 服务
-host-suffix, themeforest.net, 🤖 AI 服务
-host-suffix, cursor.sh, 🤖 AI 服务
-host-suffix, cursorapi.com, 🤖 AI 服务
-host-suffix, cursorvm.com, 🤖 AI 服务
-host-suffix, groq.com, 🤖 AI 服务
-host-suffix, grazie.ai, 🤖 AI 服务
-host-suffix, jetbrains.ai, 🤖 AI 服务
-host-suffix, lpsnmedia.net, 🤖 AI 服务
-host-suffix, liveperson.net, 🤖 AI 服务
-host-suffix, grok.com, 🤖 AI 服务
-host-suffix, grokbot.com, 🤖 AI 服务
-host-suffix, grokipedia.com, 🤖 AI 服务
-host-suffix, x.ai, 🤖 AI 服务
-host-suffix, githubcopilot.com, 🤖 AI 服务
-host-suffix, youmind.ai, 🤖 AI 服务
-host-suffix, envatousercontent.com, 🤖 AI 服务
-host-suffix, youmind.site, 🤖 AI 服务
 host-suffix, comfy.org, 🤖 AI 服务
 host-suffix, comfyci.org, 🤖 AI 服务
-host-suffix, comfyregistry.org, 🤖 AI 服务
+host-suffix, grok.com, 🤖 AI 服务
 host-suffix, oystermercury.top, 🤖 AI 服务
-host-suffix, envato-static.com, 🤖 AI 服务
-host-suffix, cursor.com, 🤖 AI 服务
-host-suffix, cohere.ai, 🤖 AI 服务
-host-suffix, coderabbit.ai, 🤖 AI 服务
 host-suffix, hf.co, 🤖 AI 服务
 host-suffix, hf.space, 🤖 AI 服务
 host-suffix, huggingface.co, 🤖 AI 服务
-host-suffix, poe.com, 🤖 AI 服务
-host-suffix, poecdn.net, 🤖 AI 服务
-host-suffix, codeium.com, 🤖 AI 服务
-host-suffix, codeiumdata.com, 🤖 AI 服务
-host-suffix, windsurf.build, 🤖 AI 服务
+host-suffix, grazie.ai, 🤖 AI 服务
+host-suffix, jetbrains.ai, 🤖 AI 服务
 host-suffix, windsurf.com, 🤖 AI 服务
+host-suffix, windsurf.build, 🤖 AI 服务
+host-suffix, manus.im, 🤖 AI 服务
+host-suffix, manuscdn.com, 🤖 AI 服务
+host-suffix, youmind.ai, 🤖 AI 服务
+host-suffix, youmind.com, 🤖 AI 服务
+host-suffix, youmind.site, 🤖 AI 服务
+host-suffix, oaiusercontent.com, 🤖 AI 服务
+host-suffix, sora.com, 🤖 AI 服务
+host-suffix, chatgpt.site, 🤖 AI 服务
+host-suffix, crixet.com, 🤖 AI 服务
+host-suffix, oaistatic.com, 🤖 AI 服务
+host-suffix, oaistatsig.com, 🤖 AI 服务
+host-suffix, openai.org, 🤖 AI 服务
+host-suffix, chat.com, 🤖 AI 服务
+host-suffix, comfyregistry.org, 🤖 AI 服务
+host-suffix, cohere.ai, 🤖 AI 服务
+host-suffix, coderabbit.ai, 🤖 AI 服务
+host-suffix, codeiumdata.com, 🤖 AI 服务
+host-suffix, codeium.com, 🤖 AI 服务
+host-suffix, poecdn.net, 🤖 AI 服务
+host-suffix, perplexity.ai, 🤖 AI 服务
+host-suffix, perplexity.com, 🤖 AI 服务
+host-suffix, pplx.ai, 🤖 AI 服务
+host-suffix, ant.dev, 🤖 AI 服务
+host-suffix, anthropic.com, 🤖 AI 服务
+host-suffix, anthropic.team, 🤖 AI 服务
+host-suffix, antspace.dev, 🤖 AI 服务
+host-suffix, chatbotclaude.com, 🤖 AI 服务
+host-suffix, clau.de, 🤖 AI 服务
+host-suffix, claude.ai, 🤖 AI 服务
+host-suffix, claude.app, 🤖 AI 服务
+host-suffix, claude.com, 🤖 AI 服务
+host-suffix, claude.dev, 🤖 AI 服务
+host-suffix, claude.new, 🤖 AI 服务
+host-suffix, claude.site, 🤖 AI 服务
+host-suffix, claudeacademy.com, 🤖 AI 服务
+host-suffix, claudemcpclient.com, 🤖 AI 服务
+host-suffix, claudemcpcontent.com, 🤖 AI 服务
+host-suffix, claudepages.dev, 🤖 AI 服务
+host-suffix, claudestudio.com, 🤖 AI 服务
+host-suffix, claudeusercontent.com, 🤖 AI 服务
+host-suffix, cerebras.ai, 🤖 AI 服务
+host-suffix, cursor-cdn.com, 🤖 AI 服务
+host-suffix, cursor.com, 🤖 AI 服务
+host-suffix, cursor.sh, 🤖 AI 服务
+host-suffix, cursorapi.com, 🤖 AI 服务
+host-suffix, cursorvm.com, 🤖 AI 服务
 host-suffix, elevenlabs.com, 🤖 AI 服务
 host-suffix, elevenlabs.io, 🤖 AI 服务
 host-suffix, elevenlabsusercontent.com, 🤖 AI 服务
+host-suffix, envato-static.com, 🤖 AI 服务
+host-suffix, envato.com, 🤖 AI 服务
+host-suffix, envatousercontent.com, 🤖 AI 服务
+host-suffix, themeforest.net, 🤖 AI 服务
+host-suffix, githubcopilot.com, 🤖 AI 服务
 host-suffix, notebook.google, 🤖 AI 服务
 host-suffix, deepmind.google, 🤖 AI 服务
 host-suffix, antigravity-unleash.goog, 🤖 AI 服务
@@ -189,64 +215,38 @@ host-suffix, jules.google, 🤖 AI 服务
 host-suffix, notebooklm.google, 🤖 AI 服务
 host-suffix, gemini.google, 🤖 AI 服务
 host-suffix, deepmind.com, 🤖 AI 服务
-host-suffix, claudeusercontent.com, 🤖 AI 服务
-host-suffix, claudestudio.com, 🤖 AI 服务
-host-suffix, claudepages.dev, 🤖 AI 服务
-host-suffix, claudemcpcontent.com, 🤖 AI 服务
-host-suffix, claudemcpclient.com, 🤖 AI 服务
-host-suffix, claudeacademy.com, 🤖 AI 服务
-host-suffix, claude.site, 🤖 AI 服务
-host-suffix, claude.new, 🤖 AI 服务
-host-suffix, claude.dev, 🤖 AI 服务
-host-suffix, claude.com, 🤖 AI 服务
-host-suffix, claude.app, 🤖 AI 服务
-host-suffix, claude.ai, 🤖 AI 服务
-host-suffix, clau.de, 🤖 AI 服务
-host-suffix, chatbotclaude.com, 🤖 AI 服务
-host-suffix, antspace.dev, 🤖 AI 服务
-host-suffix, anthropic.team, 🤖 AI 服务
-host-suffix, anthropic.com, 🤖 AI 服务
-host-suffix, ant.dev, 🤖 AI 服务
-host-suffix, sora.com, 🤖 AI 服务
-host-suffix, chatgpt.com, 🤖 AI 服务
-host-suffix, manus.im, 🤖 AI 服务
-host-suffix, manuscdn.com, 🤖 AI 服务
-host-suffix, oaiusercontent.com, 🤖 AI 服务
-host-suffix, openai.com, 🤖 AI 服务
-host-suffix, chatgpt.site, 🤖 AI 服务
-host-suffix, crixet.com, 🤖 AI 服务
-host-suffix, oaistatic.com, 🤖 AI 服务
-host-suffix, oaistatsig.com, 🤖 AI 服务
-host-suffix, openai.org, 🤖 AI 服务
-host-suffix, chat.com, 🤖 AI 服务
-host-suffix, makersuite.google.com, 🤖 AI 服务
-host-suffix, gemini.google.com, 🤖 AI 服务
-host-suffix, host.livekit.cloud, 🤖 AI 服务
-host-suffix, chatgpt.livekit.cloud, 🤖 AI 服务
+host-suffix, poe.com, 🤖 AI 服务
+host-suffix, lpsnmedia.net, 🤖 AI 服务
+host-suffix, liveperson.net, 🤖 AI 服务
+host-suffix, groq.com, 🤖 AI 服务
 host-suffix, turn.livekit.cloud, 🤖 AI 服务
-host-suffix, copilot.cloud.microsoft, 🤖 AI 服务
-host-suffix, generativelanguage.googleapis.com, 🤖 AI 服务
-host-suffix, opal.google.com, 🤖 AI 服务
-host-suffix, proactivebackend-pa.googleapis.com, 🤖 AI 服务
-host-suffix, aida.googleapis.com, 🤖 AI 服务
-host-suffix, aicode.googleapis.com, 🤖 AI 服务
-host-suffix, aisandbox-pa.googleapis.com, 🤖 AI 服务
-host-suffix, flow.google.com, 🤖 AI 服务
-host-suffix, copilot.microsoft.com, 🤖 AI 服务
-host-suffix, geller-pa.googleapis.com, 🤖 AI 服务
-host-suffix, robinfrontend-pa.googleapis.com, 🤖 AI 服务
-host-suffix, labs.google.com, 🤖 AI 服务
-host-suffix, stitch.withgoogle.com, 🤖 AI 服务
-host-suffix, notebooklm.google.com, 🤖 AI 服务
-host-suffix, bard.google.com, 🤖 AI 服务
+host-suffix, gemini.google.com, 🤖 AI 服务
 host-suffix, aistudio.google.com, 🤖 AI 服务
-host-suffix, gemini.gstatic.com, 🤖 AI 服务
 host-suffix, jules.google.com, 🤖 AI 服务
-host-suffix, notebook.google.com, 🤖 AI 服务
+host-suffix, makersuite.google.com, 🤖 AI 服务
+host-suffix, stitch.withgoogle.com, 🤖 AI 服务
+host-suffix, robinfrontend-pa.googleapis.com, 🤖 AI 服务
+host-suffix, flow.google.com, 🤖 AI 服务
+host-suffix, aisandbox-pa.googleapis.com, 🤖 AI 服务
+host-suffix, aicode.googleapis.com, 🤖 AI 服务
+host-suffix, aida.googleapis.com, 🤖 AI 服务
+host-suffix, proactivebackend-pa.googleapis.com, 🤖 AI 服务
+host-suffix, opal.google.com, 🤖 AI 服务
+host-suffix, bard.google.com, 🤖 AI 服务
+host-suffix, notebooklm.google.com, 🤖 AI 服务
 host-suffix, grok.x.com, 🤖 AI 服务
-host-suffix, grazie.aws.intellij.net, 🤖 AI 服务
+host-suffix, chatgpt.livekit.cloud, 🤖 AI 服务
+host-suffix, geller-pa.googleapis.com, 🤖 AI 服务
+host-suffix, labs.google.com, 🤖 AI 服务
+host-suffix, notebook.google.com, 🤖 AI 服务
+host-suffix, gemini.gstatic.com, 🤖 AI 服务
+host-suffix, generativelanguage.googleapis.com, 🤖 AI 服务
+host-suffix, copilot.cloud.microsoft, 🤖 AI 服务
+host-suffix, copilot.microsoft.com, 🤖 AI 服务
+host-suffix, host.livekit.cloud, 🤖 AI 服务
 host-suffix, gateway.ai.cloudflare.com, 🤖 AI 服务
 host-suffix, coderabbit.gallery.vsassets.io, 🤖 AI 服务
+host-suffix, grazie.aws.intellij.net, 🤖 AI 服务
 host-suffix, labstailwind.pa.googleapis.com, 🤖 AI 服务
 host-suffix, openai.com.cdn.cloudflare.net, 🤖 AI 服务
 host, browser-intake-datadoghq.com, 🤖 AI 服务
@@ -255,6 +255,8 @@ host, o33249.ingest.us.sentry.io, 🤖 AI 服务
 host, openai.qualtrics.com, 🤖 AI 服务
 host, http-intake.logs.us5.datadoghq.com, 🤖 AI 服务
 host, o1158394.ingest.us.sentry.io, 🤖 AI 服务
+host, copilot-telemetry-service.githubusercontent.com, 🤖 AI 服务
+host, copilot-telemetry.githubusercontent.com, 🤖 AI 服务
 host-suffix, coze.com, 🤖 AI 服务
 host-suffix, marscode.com, 🤖 AI 服务
 host-suffix, trae.ai, 🤖 AI 服务
@@ -262,8 +264,6 @@ host-suffix, cici.com, 🤖 AI 服务
 host-suffix, ciciai.com, 🤖 AI 服务
 host-suffix, ciciaicdn.com, 🤖 AI 服务
 host-suffix, dola.com, 🤖 AI 服务
-host, copilot-telemetry-service.githubusercontent.com, 🤖 AI 服务
-host, copilot-telemetry.githubusercontent.com, 🤖 AI 服务
 # youtube
 host, yt3.googleusercontent.com, 📹 油管视频
 host-suffix, youtube, 📹 油管视频
@@ -535,8 +535,10 @@ host, scholar.googleusercontent.com, 📚 教育学术
 host, scholar.l.google.com, 📚 教育学术
 host, imperial.insendi.com, 📚 教育学术
 host-suffix, mit, 📚 教育学术
-host-suffix, xn--fiq80y3xbiwr.xn--j6w193g, 📚 教育学术
-host-suffix, global-sci.org, 📚 教育学术
+host-suffix, ieee-aess.org, 📚 教育学术
+host-suffix, galegroup.com, 📚 教育学术
+host-suffix, aclweb.org, 📚 教育学术
+host-suffix, acm.org, 📚 教育学术
 host-suffix, acs.org, 📚 教育学术
 host-suffix, agu.org, 📚 教育学术
 host-suffix, aiaa.org, 📚 教育学术
@@ -546,6 +548,7 @@ host-suffix, airitilibrary.com, 📚 教育学术
 host-suffix, alexanderstreet.com, 📚 教育学术
 host-suffix, alphaxiv.org, 📚 教育学术
 host-suffix, altmetric.com, 📚 教育学术
+host-suffix, sci-hub.st, 📚 教育学术
 host-suffix, ams.org, 📚 教育学术
 host-suffix, analytictech.com, 📚 教育学术
 host-suffix, anatomy.tv, 📚 教育学术
@@ -598,26 +601,23 @@ host-suffix, emerald.com, 📚 教育学术
 host-suffix, ems-ph.org, 📚 教育学术
 host-suffix, eurekaselect.com, 📚 教育学术
 host-suffix, europepmc.org, 📚 教育学术
-host-suffix, facultyopinions.com, 📚 教育学术
+host-suffix, ieee-cas.org, 📚 教育学术
 host-suffix, frontiersin.org, 📚 教育学术
 host-suffix, gale.com, 📚 教育学术
-host-suffix, edu.hk, 📚 教育学术
+host-suffix, ieee-ceda.org, 📚 教育学术
 host-suffix, geolytics.com, 📚 教育学术
 host-suffix, ggsrv.com, 📚 教育学术
-host-suffix, cuhk.hk, 📚 教育学术
+host-suffix, global-sci.org, 📚 教育学术
 host-suffix, heinonline.org, 📚 教育学术
 host-suffix, highwirepress.com, 📚 教育学术
 host-suffix, hindawi.com, 📚 教育学术
 host-suffix, hotcrp.com, 📚 教育学术
 host-suffix, icevirtuallibrary.com, 📚 教育学术
-host-suffix, vtsociety.org, 📚 教育学术
-host-suffix, technologyandsociety.org, 📚 教育学术
-host-suffix, signalprocessingsociety.org, 📚 教育学术
-host-suffix, photonicssociety.org, 📚 教育学术
+host-suffix, sci-hub.ee, 📚 教育学术
 host-suffix, igi-global.com, 📚 教育学术
 host-suffix, igpublish.com, 📚 教育学术
-host-suffix, mtt.org, 📚 教育学术
-host-suffix, itsoc.org, 📚 教育学术
+host-suffix, sci-hub.se, 📚 教育学术
+host-suffix, proquest.com, 📚 教育学术
 host-suffix, informs.org, 📚 教育学术
 host-suffix, ioinformatics.org, 📚 教育学术
 host-suffix, iop.org, 📚 教育学术
@@ -629,11 +629,11 @@ host-suffix, jbe-platform.com, 📚 教育学术
 host-suffix, jmlr.org, 📚 教育学术
 host-suffix, jneurosci.org, 📚 教育学术
 host-suffix, jove.com, 📚 教育学术
-host-suffix, ieeesystemscouncil.org, 📚 教育学术
+host-suffix, serialssolutions.com, 📚 教育学术
 host-suffix, jstor.org, 📚 教育学术
 host-suffix, karger.com, 📚 教育学术
 host-suffix, kuke.com, 📚 教育学术
-host-suffix, ieeesmc.org, 📚 教育学术
+host-suffix, oxfordwesternmusic.com, 📚 教育学术
 host-suffix, lexisnexis.com, 📚 教育学术
 host-suffix, literatumonline.com, 📚 教育学术
 host-suffix, mdpi.com, 📚 教育学术
@@ -641,15 +641,15 @@ host-suffix, medrxiv.org, 📚 教育学术
 host-suffix, morganclaypool.com, 📚 教育学术
 host-suffix, nature.com, 📚 教育学术
 host-suffix, naturemag.org, 📚 教育学术
-host-suffix, ieeeoes.org, 📚 教育学术
-host-suffix, ieeenano.org, 📚 教育学术
+host-suffix, oxfordscholarship.com, 📚 教育学术
+host-suffix, oxfordlawtrove.com, 📚 教育学术
 host-suffix, nejm.org, 📚 教育学术
 host-suffix, neurology.org, 📚 教育学术
-host-suffix, ieeemagnetics.org, 📚 教育学术
+host-suffix, oxfordreference.com, 📚 教育学术
 host-suffix, oecd-ilibrary.org, 📚 教育学术
 host-suffix, openreview.net, 📚 教育学术
 host-suffix, optica.org, 📚 教育学术
-host-suffix, xn--fiq80y.hk, 📚 教育学术
+host-suffix, ieee-edusociety.org, 📚 教育学术
 host-suffix, ovid.com, 📚 教育学术
 host-suffix, peerj.com, 📚 教育学术
 host-suffix, physiology.org, 📚 教育学术
@@ -703,114 +703,132 @@ host-suffix, sanjesh.org, 📚 教育学术
 host-suffix, sharif.edu, 📚 教育学术
 host-suffix, sharif.ir, 📚 教育学术
 host-suffix, srttu.edu, 📚 教育学术
-host-suffix, ieeedeis.org, 📚 教育学术
-host-suffix, clarivate.com, 📚 教育学术
-host-suffix, webofknowledge.com, 📚 教育学术
-host-suffix, webofscience.com, 📚 教育学术
-host-suffix, newisiknowledge.com, 📚 教育学术
-host-suffix, isiknowledge.com, 📚 教育学术
-host-suffix, tandfonline.com, 📚 教育学术
-host-suffix, taylorandfrancis.com, 📚 教育学术
-host-suffix, taylorfrancis.com, 📚 教育学术
-host-suffix, ieeecss.org, 📚 教育学术
-host-suffix, xn--uis44a.xn--j6w193g, 📚 教育学术
-host-suffix, xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g, 📚 教育学术
-host-suffix, hku.hk, 📚 教育学术
-host-suffix, xn--pssu7cv61af44b.hk, 📚 教育学术
-host-suffix, xn--pssu7cv61af44b.xn--j6w193g, 📚 教育学术
-host-suffix, xn--pssu7ci3q5oge0ai91q.xn--j6w193g, 📚 教育学术
-host-suffix, hkust.hk, 📚 教育学术
-host-suffix, xn--pssu7ci2j23mp9ny48b.hk, 📚 教育学术
-host-suffix, xn--pssu7ci2j23mp9ny48b.xn--j6w193g, 📚 教育学术
-host-suffix, hkbu.hk, 📚 教育学术
-host-suffix, polyu.hk, 📚 教育学术
-host-suffix, xn--fiq80y3xbiwr.hk, 📚 教育学术
-host-suffix, eduhk.hk, 📚 教育学术
-host-suffix, xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g, 📚 教育学术
-host-suffix, xn--fiq80y3xbiwrs0kiu9d.hk, 📚 教育学术
-host-suffix, cityu.hk, 📚 教育学术
-host-suffix, xn--wcvs22d.xn--j6w193g, 📚 教育学术
+host-suffix, oxfordre.com, 📚 教育学术
+host-suffix, ieee.org, 📚 教育学术
+host-suffix, ieee.tv, 📚 教育学术
+host-suffix, tryengineering.org, 📚 教育学术
+host-suffix, ieee-ccnc.org, 📚 教育学术
+host-suffix, ieee-ecce.org, 📚 教育学术
+host-suffix, ieeemce.org, 📚 教育学术
+host-suffix, standardsuniversity.org, 📚 教育学术
+host-suffix, ieee-region6.org, 📚 教育学术
+host-suffix, ieee.ca, 📚 教育学术
+host-suffix, ieeer10.org, 📚 教育学术
+host-suffix, ieeer5.org, 📚 教育学术
+host-suffix, ieeer8.org, 📚 教育学术
+host-suffix, ieeeusa.org, 📚 教育学术
+host-suffix, ieeefoundation.org, 📚 教育学术
+host-suffix, ieee-into-focus.org, 📚 教育学术
+host-suffix, ieee-vics.org, 📚 教育学术
+host-suffix, ieeeday.org, 📚 教育学术
+host-suffix, datasheets360.com, 📚 教育学术
+host-suffix, globalspec.com, 📚 教育学术
+host-suffix, ieee-isto.org, 📚 教育学术
+host-suffix, techstreet.com, 📚 教育学术
+host-suffix, computer.org, 📚 教育学术
+host-suffix, comsoc.org, 📚 教育学术
+host-suffix, embs.org, 📚 教育学术
+host-suffix, emcs.org, 📚 教育学术
+host-suffix, grss-ieee.org, 📚 教育学术
 host-suffix, aacrjournals.org, 📚 教育学术
-host-suffix, galegroup.com, 📚 教育学术
-host-suffix, acm.org, 📚 教育学术
+host-suffix, facultyopinions.com, 📚 教育学术
+host-suffix, oxfordhandbooks.com, 📚 教育学术
 host-suffix, osapublishing.org, 📚 教育学术
-host-suffix, xn--fiq80y.xn--j6w193g, 📚 教育学术
-host-suffix, ieeecsc.org, 📚 教育学术
-host-suffix, ieeeaps.org, 📚 教育学术
-host-suffix, ieee-uffc.org, 📚 教育学术
-host-suffix, ieee-tems.org, 📚 教育学术
-host-suffix, ieee-sensors.org, 📚 教育学术
-host-suffix, ieee-ras.org, 📚 教育学术
-host-suffix, ieee-pes.org, 📚 教育学术
-host-suffix, ieee-pels.org, 📚 教育学术
-host-suffix, ieee-npss.org, 📚 教育学术
-host-suffix, ieee-ims.org, 📚 教育学术
 host-suffix, ieee-ies.org, 📚 教育学术
-host-suffix, sci-hub.se, 📚 教育学术
-host-suffix, sci-hub.ee, 📚 教育学术
-host-suffix, sci-hub.st, 📚 教育学术
-host-suffix, ieee-edusociety.org, 📚 教育学术
-host-suffix, ieee-ceda.org, 📚 教育学术
-host-suffix, ieee-cas.org, 📚 教育学术
-host-suffix, sciencedirect.com, 📚 教育学术
-host-suffix, sciencedirectassets.com, 📚 教育学术
+host-suffix, ieee-ims.org, 📚 教育学术
+host-suffix, ieee-npss.org, 📚 教育学术
+host-suffix, ieee-pels.org, 📚 教育学术
+host-suffix, ieee-pes.org, 📚 教育学术
+host-suffix, ieee-ras.org, 📚 教育学术
+host-suffix, ieee-sensors.org, 📚 教育学术
+host-suffix, ieee-tems.org, 📚 教育学术
+host-suffix, ieee-uffc.org, 📚 教育学术
+host-suffix, ieeeaps.org, 📚 教育学术
+host-suffix, ieeecsc.org, 📚 教育学术
+host-suffix, ieeecss.org, 📚 教育学术
+host-suffix, ieeedeis.org, 📚 教育学术
+host-suffix, ieeemagnetics.org, 📚 教育学术
+host-suffix, ieeenano.org, 📚 教育学术
+host-suffix, ieeeoes.org, 📚 教育学术
+host-suffix, ieeesmc.org, 📚 教育学术
+host-suffix, ieeesystemscouncil.org, 📚 教育学术
+host-suffix, itsoc.org, 📚 教育学术
+host-suffix, mtt.org, 📚 教育学术
+host-suffix, photonicssociety.org, 📚 教育学术
+host-suffix, signalprocessingsociety.org, 📚 教育学术
+host-suffix, technologyandsociety.org, 📚 教育学术
+host-suffix, vtsociety.org, 📚 教育学术
 host-suffix, apress.com, 📚 教育学术
 host-suffix, springer.com, 📚 教育学术
 host-suffix, springerlink.com, 📚 教育学术
 host-suffix, springernature.com, 📚 教育学术
 host-suffix, wkap.nl, 📚 教育学术
-host-suffix, oxfordbibliographies.com, 📚 教育学术
-host-suffix, cambridge.org, 📚 教育学术
-host-suffix, cambridgeschoolshakespeare.com, 📚 教育学术
-host-suffix, cambridgedigital.net, 📚 教育学术
-host-suffix, cambridgemaths.org, 📚 教育学术
-host-suffix, opac-project.eu, 📚 教育学术
-host-suffix, livinno.org, 📚 教育学术
-host-suffix, universitypressscholarship.com, 📚 教育学术
-host-suffix, imperialbusiness.school, 📚 教育学术
-host-suffix, ukwhoswho.com, 📚 教育学术
-host-suffix, sipriyearbook.org, 📚 教育学术
-host-suffix, oxfordfirstsource.com, 📚 教育学术
-host-suffix, oxfordscholarlyeditions.com, 📚 教育学术
-host-suffix, blackstonespoliceservice.com, 📚 教育学术
-host-suffix, epigeum.com, 📚 教育学术
-host-suffix, oed.com, 📚 教育学术
-host-suffix, omscr.com, 📚 教育学术
-host-suffix, oup.com, 📚 教育学术
-host-suffix, ouplaw.com, 📚 教育学术
-host-suffix, veryshortintroductions.com, 📚 教育学术
-host-suffix, ac.uk, 📚 教育学术
-host-suffix, oxfordaasc.com, 📚 教育学术
-host-suffix, oxfordartonline.com, 📚 教育学术
-host-suffix, oxfordclinicalpsych.com, 📚 教育学术
-host-suffix, oxforddnb.com, 📚 教育学术
-host-suffix, anb.org, 📚 教育学术
-host-suffix, oxfordpoliticstrove.com, 📚 教育学术
-host-suffix, amamanualofstyle.com, 📚 教育学术
-host-suffix, oxfordmedicine.com, 📚 教育学术
+host-suffix, hkust.hk, 📚 教育学术
+host-suffix, hkbu.hk, 📚 教育学术
+host-suffix, cityu.hk, 📚 教育学术
+host-suffix, xn--uis44a.xn--j6w193g, 📚 教育学术
+host-suffix, polyu.hk, 📚 教育学术
+host-suffix, xn--pssu7ci2j23mp9ny48b.xn--j6w193g, 📚 教育学术
+host-suffix, cuhk.hk, 📚 教育学术
+host-suffix, xn--fiq80y.hk, 📚 教育学术
+host-suffix, xn--fiq80y.xn--j6w193g, 📚 教育学术
+host-suffix, xn--fiq80y3xbiwr.hk, 📚 教育学术
+host-suffix, xn--fiq80y3xbiwr.xn--j6w193g, 📚 教育学术
+host-suffix, xn--fiq80y3xbiwrs0kiu9d.hk, 📚 教育学术
+host-suffix, xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g, 📚 教育学术
+host-suffix, xn--pssu7ci2j23mp9ny48b.hk, 📚 教育学术
+host-suffix, eduhk.hk, 📚 教育学术
+host-suffix, xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g, 📚 教育学术
+host-suffix, xn--wcvs22d.xn--j6w193g, 📚 教育学术
+host-suffix, xn--pssu7ci3q5oge0ai91q.xn--j6w193g, 📚 教育学术
+host-suffix, edu.hk, 📚 教育学术
+host-suffix, xn--pssu7cv61af44b.xn--j6w193g, 📚 教育学术
+host-suffix, hku.hk, 📚 教育学术
+host-suffix, xn--pssu7cv61af44b.hk, 📚 教育学术
 host-suffix, oxfordmusiconline.com, 📚 教育学术
-host-suffix, oxfordhandbooks.com, 📚 教育学术
-host-suffix, oxfordre.com, 📚 教育学术
-host-suffix, oxfordreference.com, 📚 教育学术
-host-suffix, oxfordlawtrove.com, 📚 教育学术
-host-suffix, oxfordscholarship.com, 📚 教育学术
-host-suffix, oxfordwesternmusic.com, 📚 教育学术
-host-suffix, ieee-aess.org, 📚 教育学术
-host-suffix, grss-ieee.org, 📚 教育学术
-host-suffix, emcs.org, 📚 教育学术
-host-suffix, embs.org, 📚 教育学术
-host-suffix, comsoc.org, 📚 教育学术
-host-suffix, computer.org, 📚 教育学术
-host-suffix, techstreet.com, 📚 教育学术
-host-suffix, ieee-isto.org, 📚 教育学术
+host-suffix, oxfordmedicine.com, 📚 教育学术
+host-suffix, amamanualofstyle.com, 📚 教育学术
+host-suffix, oxfordpoliticstrove.com, 📚 教育学术
+host-suffix, anb.org, 📚 教育学术
+host-suffix, oxforddnb.com, 📚 教育学术
+host-suffix, oxfordclinicalpsych.com, 📚 教育学术
+host-suffix, oxfordartonline.com, 📚 教育学术
+host-suffix, oxfordaasc.com, 📚 教育学术
+host-suffix, ac.uk, 📚 教育学术
+host-suffix, veryshortintroductions.com, 📚 教育学术
+host-suffix, clarivate.com, 📚 教育学术
+host-suffix, webofknowledge.com, 📚 教育学术
+host-suffix, webofscience.com, 📚 教育学术
+host-suffix, newisiknowledge.com, 📚 教育学术
+host-suffix, isiknowledge.com, 📚 教育学术
 host-suffix, apa.org, 📚 教育学术
 host-suffix, psyccareers.com, 📚 教育学术
-host-suffix, aclweb.org, 📚 教育学术
+host-suffix, doi.org, 📚 教育学术
+host-suffix, doi.info, 📚 教育学术
+host-suffix, cell.com, 📚 教育学术
+host-suffix, clinicalkey.com, 📚 教育学术
+host-suffix, els-cdn.com, 📚 教育学术
+host-suffix, elsevier-ae.com, 📚 教育学术
+host-suffix, elsevier.com, 📚 教育学术
+host-suffix, elsevier.io, 📚 教育学术
+host-suffix, engineeringvillage.com, 📚 教育学术
+host-suffix, evise.com, 📚 教育学术
+host-suffix, fundinginstitutional.com, 📚 教育学术
+host-suffix, knovel.com, 📚 教育学术
+host-suffix, mendeley.com, 📚 教育学术
+host-suffix, reaxys.com, 📚 教育学术
+host-suffix, scival.com, 📚 教育学术
+host-suffix, scopus.com, 📚 教育学术
+host-suffix, ouplaw.com, 📚 教育学术
 host-suffix, mit.edu, 📚 教育学术
 host-suffix, mit.net, 📚 教育学术
 host-suffix, mitpressjournals.org, 📚 教育学术
-host-suffix, serialssolutions.com, 📚 教育学术
-host-suffix, proquest.com, 📚 教育学术
+host-suffix, sciencedirect.com, 📚 教育学术
+host-suffix, sciencedirectassets.com, 📚 教育学术
+host-suffix, tandfonline.com, 📚 教育学术
+host-suffix, taylorandfrancis.com, 📚 教育学术
+host-suffix, taylorfrancis.com, 📚 教育学术
+host-suffix, oup.com, 📚 教育学术
 host-suffix, bookshome.info, 📚 教育学术
 host-suffix, 2lib.org, 📚 教育学术
 host-suffix, 1lib.domains, 📚 教育学术
@@ -858,58 +876,40 @@ host-suffix, z-library.sk, 📚 教育学术
 host-suffix, z-library.se, 📚 教育学术
 host-suffix, zlib.life, 📚 教育学术
 host-suffix, zlibcdn.com, 📚 教育学术
-host-suffix, globalspec.com, 📚 教育学术
-host-suffix, doi.org, 📚 教育学术
-host-suffix, doi.info, 📚 教育学术
-host-suffix, cell.com, 📚 教育学术
-host-suffix, clinicalkey.com, 📚 教育学术
-host-suffix, els-cdn.com, 📚 教育学术
-host-suffix, elsevier-ae.com, 📚 教育学术
-host-suffix, elsevier.com, 📚 教育学术
-host-suffix, elsevier.io, 📚 教育学术
-host-suffix, engineeringvillage.com, 📚 教育学术
-host-suffix, evise.com, 📚 教育学术
-host-suffix, fundinginstitutional.com, 📚 教育学术
-host-suffix, knovel.com, 📚 教育学术
-host-suffix, mendeley.com, 📚 教育学术
-host-suffix, reaxys.com, 📚 教育学术
-host-suffix, scival.com, 📚 教育学术
-host-suffix, scopus.com, 📚 教育学术
-host-suffix, ieee.org, 📚 教育学术
-host-suffix, ieee.tv, 📚 教育学术
-host-suffix, tryengineering.org, 📚 教育学术
-host-suffix, ieee-ccnc.org, 📚 教育学术
-host-suffix, ieee-ecce.org, 📚 教育学术
-host-suffix, ieeemce.org, 📚 教育学术
-host-suffix, standardsuniversity.org, 📚 教育学术
-host-suffix, ieee-region6.org, 📚 教育学术
-host-suffix, ieee.ca, 📚 教育学术
-host-suffix, ieeer10.org, 📚 教育学术
-host-suffix, ieeer5.org, 📚 教育学术
-host-suffix, ieeer8.org, 📚 教育学术
-host-suffix, ieeeusa.org, 📚 教育学术
-host-suffix, ieeefoundation.org, 📚 教育学术
-host-suffix, ieee-into-focus.org, 📚 教育学术
-host-suffix, ieee-vics.org, 📚 教育学术
-host-suffix, ieeeday.org, 📚 教育学术
-host-suffix, datasheets360.com, 📚 教育学术
+host-suffix, omscr.com, 📚 教育学术
+host-suffix, oxfordbibliographies.com, 📚 教育学术
+host-suffix, cambridge.org, 📚 教育学术
+host-suffix, cambridgeschoolshakespeare.com, 📚 教育学术
+host-suffix, cambridgedigital.net, 📚 教育学术
+host-suffix, cambridgemaths.org, 📚 教育学术
+host-suffix, opac-project.eu, 📚 教育学术
+host-suffix, livinno.org, 📚 教育学术
+host-suffix, universitypressscholarship.com, 📚 教育学术
+host-suffix, imperialbusiness.school, 📚 教育学术
+host-suffix, ukwhoswho.com, 📚 教育学术
+host-suffix, sipriyearbook.org, 📚 教育学术
+host-suffix, oxfordfirstsource.com, 📚 教育学术
+host-suffix, oxfordscholarlyeditions.com, 📚 教育学术
+host-suffix, blackstonespoliceservice.com, 📚 教育学术
+host-suffix, epigeum.com, 📚 教育学术
+host-suffix, oed.com, 📚 教育学术
 host-suffix, nii.ac.jp, 📚 教育学术
+host-suffix, academic.eb.com, 📚 教育学术
+host-suffix, lawdata.com.tw, 📚 教育学术
+host-suffix, dln1.ncdn.ec, 📚 教育学术
+host-suffix, acaric.co.jp, 📚 教育学术
+host-suffix, sci-hub.it.nf, 📚 教育学术
+host-suffix, tandf.co.uk, 📚 教育学术
+host-suffix, ncl.edu.tw, 📚 教育学术
 host-suffix, dlib.eastview.com, 📚 教育学术
 host-suffix, sci.hubg.org, 📚 教育学术
 host-suffix, sci-hub.mksa.top, 📚 教育学术
-host-suffix, sci-hub.it.nf, 📚 教育学术
-host-suffix, dln1.ncdn.ec, 📚 教育学术
-host-suffix, academic.eb.com, 📚 教育学术
-host-suffix, lawdata.com.tw, 📚 教育学术
-host-suffix, tandf.co.uk, 📚 教育学术
-host-suffix, ncl.edu.tw, 📚 教育学术
-host-suffix, acaric.co.jp, 📚 教育学术
-host-suffix, amdigital.co.uk, 📚 教育学术
 host-suffix, infolinker.com.tw, 📚 教育学术
 host-suffix, hanzhen.xmulib.org, 📚 教育学术
 host-suffix, icsd.fiz-karlsruhe.de, 📚 教育学术
-host-suffix, jstage.jst.go.jp, 📚 教育学术
+host-suffix, amdigital.co.uk, 📚 教育学术
 host-suffix, ncbi.nlm.nih.gov, 📚 教育学术
+host-suffix, jstage.jst.go.jp, 📚 教育学术
 # coursera
 host-suffix, coursera-for-business.org, 📚 教育学术
 host-suffix, coursera.community, 📚 教育学术
@@ -1070,10 +1070,10 @@ host-suffix, octocaptcha.com, 🐱 代码托管
 host-suffix, opensource.guide, 🐱 代码托管
 host-suffix, repo.new, 🐱 代码托管
 host-suffix, thegithubshop.com, 🐱 代码托管
+host-suffix, githubcopilot.com, 🐱 代码托管
 host-suffix, npm.community, 🐱 代码托管
 host-suffix, npmjs.com, 🐱 代码托管
 host-suffix, npmjs.org, 🐱 代码托管
-host-suffix, githubcopilot.com, 🐱 代码托管
 host-suffix, cafe.github.com, 🐱 代码托管
 host-suffix, collector.github.com, 🐱 代码托管
 host, copilot-telemetry-service.githubusercontent.com, 🐱 代码托管
@@ -1898,22 +1898,22 @@ host, espn.api.edge.bamgrid.com, 🏰 迪士尼+
 host, espn.hb.omtrdc.net, 🏰 迪士尼+
 host, espndotcom.tt.omtrdc.net, 🏰 迪士尼+
 host, hulu.playback.edge.bamgrid.com, 🏰 迪士尼+
-host-suffix, huluad.com, 🏰 迪士尼+
+host-suffix, callhulu.com, 🏰 迪士尼+
 host-suffix, disney.hu, 🏰 迪士尼+
-host-suffix, edgedatg.com, 🏰 迪士尼+
+host-suffix, themarvelexperiencetour.com, 🏰 迪士尼+
 host-suffix, disney.ca, 🏰 迪士尼+
 host-suffix, disney.ch, 🏰 迪士尼+
-host-suffix, abcnews.com, 🏰 迪士尼+
-host-suffix, abc.com, 🏰 迪士尼+
-host-suffix, abc-studios.com, 🏰 迪士尼+
-host-suffix, starplus.com, 🏰 迪士尼+
-host-suffix, starott.com, 🏰 迪士尼+
-host-suffix, ngeo.com, 🏰 迪士尼+
+host-suffix, marvelsuperwar.com, 🏰 迪士尼+
+host-suffix, marvelsuperheroseptember.com, 🏰 迪士尼+
+host-suffix, marvelspotlightplays.com, 🏰 迪士尼+
+host-suffix, marvelsdoubleagent.com, 🏰 迪士尼+
+host-suffix, marvelpinball.com, 🏰 迪士尼+
+host-suffix, marvelparty.net, 🏰 迪士尼+
 host-suffix, disney.com, 🏰 迪士尼+
-host-suffix, nationalgeographicpartners.com, 🏰 迪士尼+
-host-suffix, nationalgeographic.com, 🏰 迪士尼+
-host-suffix, natgeomaps.com, 🏰 迪士尼+
-host-suffix, themarvelexperiencetour.com, 🏰 迪士尼+
+host-suffix, marveldimensionofheroes.com, 🏰 迪士尼+
+host-suffix, marvel10thanniversary.com, 🏰 迪士尼+
+host-suffix, marvel.com, 🏰 迪士尼+
+host-suffix, wwwhuluplus.com, 🏰 迪士尼+
 host-suffix, disney.cz, 🏰 迪士尼+
 host-suffix, disney.de, 🏰 迪士尼+
 host-suffix, disney.dk, 🏰 迪士尼+
@@ -1948,19 +1948,19 @@ host-suffix, disneylandparis.com, 🏰 迪士尼+
 host-suffix, hongkongdisneyland.com, 🏰 迪士尼+
 host-suffix, tokyodisneyresort.jp, 🏰 迪士尼+
 host-suffix, 20thcenturystudios.com, 🏰 迪士尼+
-host-suffix, marvelsuperwar.com, 🏰 迪士尼+
-host-suffix, marvelsuperheroseptember.com, 🏰 迪士尼+
+host-suffix, thehulubraintrust.com, 🏰 迪士尼+
+host-suffix, registerhulu.com, 🏰 迪士尼+
 host-suffix, 20thcenturystudios.jp, 🏰 迪士尼+
 host-suffix, adventuresbydisney.com, 🏰 迪士尼+
 host-suffix, disneyworld-go.com, 🏰 迪士尼+
 host-suffix, babyzone.com, 🏰 迪士尼+
-host-suffix, marvelspotlightplays.com, 🏰 迪士尼+
+host-suffix, payhulu.com, 🏰 迪士尼+
 host-suffix, detpress.com, 🏰 迪士尼+
 host-suffix, dilcdn.com, 🏰 迪士尼+
 host-suffix, disney-asia.com, 🏰 迪士尼+
 host-suffix, disney-discount.com, 🏰 迪士尼+
 host-suffix, disney-plus.net, 🏰 迪士尼+
-host-suffix, marvelsdoubleagent.com, 🏰 迪士尼+
+host-suffix, originalhulu.com, 🏰 迪士尼+
 host-suffix, disney-studio.com, 🏰 迪士尼+
 host-suffix, disney-studio.net, 🏰 迪士尼+
 host-suffix, disneyaccount.com, 🏰 迪士尼+
@@ -1980,13 +1980,13 @@ host-suffix, disneyinternationalhd.com, 🏰 迪士尼+
 host-suffix, disneyjunior.com, 🏰 迪士尼+
 host-suffix, disneyjuniortreataday.com, 🏰 迪士尼+
 host-suffix, disneylatino.com, 🏰 迪士尼+
-host-suffix, marvelpinball.com, 🏰 迪士尼+
-host-suffix, marvelparty.net, 🏰 迪士尼+
-host-suffix, marveldimensionofheroes.com, 🏰 迪士尼+
+host-suffix, myhulu.com, 🏰 迪士尼+
+host-suffix, mushymush.tv, 🏰 迪士尼+
+host-suffix, joinmaidez.com, 🏰 迪士尼+
 host-suffix, disneymagicmoments.de, 🏰 迪士尼+
 host-suffix, disneymagicmoments.es, 🏰 迪士尼+
 host-suffix, disneymagicmoments.fr, 🏰 迪士尼+
-host-suffix, marvel10thanniversary.com, 🏰 迪士尼+
+host-suffix, huluusa.com, 🏰 迪士尼+
 host-suffix, disneymagicmoments.gr, 🏰 迪士尼+
 host-suffix, disneymagicmoments.it, 🏰 迪士尼+
 host-suffix, disneymagicmoments.pl, 🏰 迪士尼+
@@ -1998,7 +1998,7 @@ host-suffix, disneymusicpromotion.com, 🏰 迪士尼+
 host-suffix, disneynewseries.com, 🏰 迪士尼+
 host-suffix, disneynow.com, 🏰 迪士尼+
 host-suffix, disneypeoplesurveys.com, 🏰 迪士尼+
-host-suffix, marvel.com, 🏰 迪士尼+
+host-suffix, hulutv.com, 🏰 迪士尼+
 host-suffix, disneyplus.com, 🏰 迪士尼+
 host-suffix, disneyprivacycenter.com, 🏰 迪士尼+
 host-suffix, disneyredirects.com, 🏰 迪士尼+
@@ -2007,7 +2007,7 @@ host-suffix, disneystore.com, 🏰 迪士尼+
 host-suffix, disneystreaming.com, 🏰 迪士尼+
 host-suffix, disneysubscription.com, 🏰 迪士尼+
 host-suffix, disneytermsofuse.com, 🏰 迪士尼+
-host-suffix, wwwhuluplus.com, 🏰 迪士尼+
+host-suffix, huluteam.com, 🏰 迪士尼+
 host-suffix, disney.bg, 🏰 迪士尼+
 host-suffix, disney.be, 🏰 迪士尼+
 host-suffix, babble.com, 🏰 迪士尼+
@@ -2032,6 +2032,20 @@ host-suffix, streamingdisney.net, 🏰 迪士尼+
 host-suffix, thestationbymaker.com, 🏰 迪士尼+
 host-suffix, thisispolaris.com, 🏰 迪士尼+
 host-suffix, watchdisneyfe.com, 🏰 迪士尼+
+host-suffix, natgeomaps.com, 🏰 迪士尼+
+host-suffix, nationalgeographic.com, 🏰 迪士尼+
+host-suffix, nationalgeographicpartners.com, 🏰 迪士尼+
+host-suffix, ngeo.com, 🏰 迪士尼+
+host-suffix, starott.com, 🏰 迪士尼+
+host-suffix, starplus.com, 🏰 迪士尼+
+host-suffix, hulustream.com, 🏰 迪士尼+
+host-suffix, hulusports.com, 🏰 迪士尼+
+host-suffix, huluspain.com, 🏰 迪士尼+
+host-suffix, hulurussia.com, 🏰 迪士尼+
+host-suffix, abc-studios.com, 🏰 迪士尼+
+host-suffix, abc.com, 🏰 迪士尼+
+host-suffix, abcnews.com, 🏰 迪士尼+
+host-suffix, edgedatg.com, 🏰 迪士尼+
 host-suffix, bamgrid.com, 🏰 迪士尼+
 host-suffix, bamtech.net, 🏰 迪士尼+
 host-suffix, dmed.technology, 🏰 迪士尼+
@@ -2042,14 +2056,14 @@ host-suffix, espn.net, 🏰 迪士尼+
 host-suffix, espncdn.com, 🏰 迪士尼+
 host-suffix, espnqa.com, 🏰 迪士尼+
 host-suffix, watchespn.com, 🏰 迪士尼+
-host-suffix, thehulubraintrust.com, 🏰 迪士尼+
+host-suffix, huluqa.com, 🏰 迪士尼+
 host-suffix, hotstar.com, 🏰 迪士尼+
 host-suffix, hotstar-cdn.net, 🏰 迪士尼+
 host-suffix, hotstar-labs.com, 🏰 迪士尼+
 host-suffix, hotstarext.com, 🏰 迪士尼+
-host-suffix, registerhulu.com, 🏰 迪士尼+
+host-suffix, hulupurchase.com, 🏰 迪士尼+
 host-suffix, 112263.com, 🏰 迪士尼+
-host-suffix, callhulu.com, 🏰 迪士尼+
+host-suffix, disney.asia, 🏰 迪士尼+
 host-suffix, findyourlimits.com, 🏰 迪士尼+
 host-suffix, freehulu.com, 🏰 迪士尼+
 host-suffix, hooloo.tv, 🏰 迪士尼+
@@ -2063,7 +2077,7 @@ host-suffix, hulu.jp, 🏰 迪士尼+
 host-suffix, hulu.tv, 🏰 迪士尼+
 host-suffix, hulu.us, 🏰 迪士尼+
 host-suffix, huluaction.com, 🏰 迪士尼+
-host-suffix, disney.asia, 🏰 迪士尼+
+host-suffix, huluad.com, 🏰 迪士尼+
 host-suffix, huluapp.com, 🏰 迪士尼+
 host-suffix, huluasks.com, 🏰 迪士尼+
 host-suffix, hulucall.com, 🏰 迪士尼+
@@ -2078,42 +2092,28 @@ host-suffix, hulunet.com, 🏰 迪士尼+
 host-suffix, hulunetwork.com, 🏰 迪士尼+
 host-suffix, huluplus.com, 🏰 迪士尼+
 host-suffix, hulupremium.com, 🏰 迪士尼+
-host-suffix, hulupurchase.com, 🏰 迪士尼+
-host-suffix, huluqa.com, 🏰 迪士尼+
-host-suffix, hulurussia.com, 🏰 迪士尼+
-host-suffix, huluspain.com, 🏰 迪士尼+
-host-suffix, hulusports.com, 🏰 迪士尼+
-host-suffix, hulustream.com, 🏰 迪士尼+
-host-suffix, huluteam.com, 🏰 迪士尼+
-host-suffix, hulutv.com, 🏰 迪士尼+
-host-suffix, huluusa.com, 🏰 迪士尼+
-host-suffix, joinmaidez.com, 🏰 迪士尼+
-host-suffix, mushymush.tv, 🏰 迪士尼+
-host-suffix, myhulu.com, 🏰 迪士尼+
-host-suffix, originalhulu.com, 🏰 迪士尼+
-host-suffix, payhulu.com, 🏰 迪士尼+
 host-suffix, disney.co.th, 🏰 迪士尼+
 host-suffix, disney.co.jp, 🏰 迪士尼+
+host-suffix, disneyturkiye.com.tr, 🏰 迪士尼+
+host-suffix, beautyandthebeastmusical.co.uk, 🏰 迪士尼+
+host-suffix, disney.co.il, 🏰 迪士尼+
+host-suffix, disney.co.kr, 🏰 迪士尼+
 host-suffix, disneytickets.co.uk, 🏰 迪士尼+
-host-suffix, disney.com.hk, 🏰 迪士尼+
+host-suffix, disneyplus.bn5x.net, 🏰 迪士尼+
 host-suffix, disneymagicmoments.gen.tr, 🏰 迪士尼+
 host-suffix, disneymagicmoments.co.za, 🏰 迪士尼+
 host-suffix, disneymagicmoments.co.uk, 🏰 迪士尼+
-host-suffix, disneymagicmoments.co.il, 🏰 迪士尼+
-host-suffix, disneyturkiye.com.tr, 🏰 迪士尼+
-host-suffix, beautyandthebeastmusical.co.uk, 🏰 迪士尼+
 host-suffix, 20thcenturystudios.com.br, 🏰 迪士尼+
-host-suffix, disney.com.br, 🏰 迪士尼+
 host-suffix, espn.co.uk, 🏰 迪士尼+
-host-suffix, disney.co.il, 🏰 迪士尼+
+host-suffix, disneymagicmoments.co.il, 🏰 迪士尼+
 host-suffix, hsprepack.akamaized.net, 🏰 迪士尼+
+host-suffix, 20thcenturystudios.com.au, 🏰 迪士尼+
+host-suffix, disney.com.tw, 🏰 迪士尼+
+host-suffix, disney.com.hk, 🏰 迪士尼+
+host-suffix, disney.com.br, 🏰 迪士尼+
 host-suffix, disney.com.au, 🏰 迪士尼+
 host-suffix, disney.co.za, 🏰 迪士尼+
 host-suffix, disney.co.uk, 🏰 迪士尼+
-host-suffix, 20thcenturystudios.com.au, 🏰 迪士尼+
-host-suffix, disneyplus.bn5x.net, 🏰 迪士尼+
-host-suffix, disney.co.kr, 🏰 迪士尼+
-host-suffix, disney.com.tw, 🏰 迪士尼+
 host-suffix, disney-portal.my.onetrust.com, 🏰 迪士尼+
 host-suffix, shanghaidisneyresort.com, 🏰 迪士尼+
 host, disney.my.sentry.io, 🏰 迪士尼+
@@ -4149,11 +4149,7 @@ host-suffix, cloudflarestaging.com, ☁️ 云服务
 host-suffix, cloudflarestoragegw.com, ☁️ 云服务
 # google
 host, google-ohttp-relay-safebrowsing.fastly-edge.com, 🔍 谷歌服务
-host, alt7-mtalk.google.com, 🔍 谷歌服务
-host, alt8-mtalk.google.com, 🔍 谷歌服务
-host, mtalk-dev.google.com, 🔍 谷歌服务
-host, mtalk-staging.google.com, 🔍 谷歌服务
-host, mtalk4.google.com, 🔍 谷歌服务
+host, android.googlesource.com, 🔍 谷歌服务
 host, firebase.googleapis.com, 🔍 谷歌服务
 host, firebaseappcheck.googleapis.com, 🔍 谷歌服务
 host, firebaseappdistribution.googleapis.com, 🔍 谷歌服务
@@ -4181,6 +4177,11 @@ host, notebooklm-pa.googleapis.com, 🔍 谷歌服务
 host, notebooklm.googleapis.com, 🔍 谷歌服务
 host, antigravity-pa.googleapis.com, 🔍 谷歌服务
 host, antigravity.googleapis.com, 🔍 谷歌服务
+host, publicca.googleapis.com, 🔍 谷歌服务
+host, preprod-publicca.googleapis.com, 🔍 谷歌服务
+host, clients1.google.com, 🔍 谷歌服务
+host, pki.google.com, 🔍 谷歌服务
+host, yt3.googleusercontent.com, 🔍 谷歌服务
 host, scholar.google.ae, 🔍 谷歌服务
 host, scholar.google.at, 🔍 谷歌服务
 host, scholar.google.be, 🔍 谷歌服务
@@ -4257,12 +4258,11 @@ host, scholar.google.si, 🔍 谷歌服务
 host, scholar.google.sk, 🔍 谷歌服务
 host, scholar.googleusercontent.com, 🔍 谷歌服务
 host, scholar.l.google.com, 🔍 谷歌服务
-host, publicca.googleapis.com, 🔍 谷歌服务
-host, preprod-publicca.googleapis.com, 🔍 谷歌服务
-host, clients1.google.com, 🔍 谷歌服务
-host, pki.google.com, 🔍 谷歌服务
-host, android.googlesource.com, 🔍 谷歌服务
-host, yt3.googleusercontent.com, 🔍 谷歌服务
+host, alt7-mtalk.google.com, 🔍 谷歌服务
+host, alt8-mtalk.google.com, 🔍 谷歌服务
+host, mtalk-dev.google.com, 🔍 谷歌服务
+host, mtalk-staging.google.com, 🔍 谷歌服务
+host, mtalk4.google.com, 🔍 谷歌服务
 host-suffix, chrome, 🔍 谷歌服务
 host-suffix, dclk, 🔍 谷歌服务
 host-suffix, gbiz, 🔍 谷歌服务
@@ -4278,7 +4278,7 @@ host-suffix, xn--qcka1pmc, 🔍 谷歌服务
 host-suffix, youtube, 🔍 谷歌服务
 host-suffix, android, 🔍 谷歌服务
 host-suffix, run.app, 🔍 谷歌服务
-host-suffix, youtube.ng, 🔍 谷歌服务
+host-suffix, youtube.ee, 🔍 谷歌服务
 host-suffix, google.as, 🔍 谷歌服务
 host-suffix, google.at, 🔍 谷歌服务
 host-suffix, google.az, 🔍 谷歌服务
@@ -4306,6 +4306,63 @@ host-suffix, google.cv, 🔍 谷歌服务
 host-suffix, google.cz, 🔍 谷歌服务
 host-suffix, google.de, 🔍 谷歌服务
 host-suffix, google.dj, 🔍 谷歌服务
+host-suffix, blogspot.mk, 🔍 谷歌服务
+host-suffix, blogspot.md, 🔍 谷歌服务
+host-suffix, blogspot.fi, 🔍 谷歌服务
+host-suffix, blogspot.lt, 🔍 谷歌服务
+host-suffix, blogspot.li, 🔍 谷歌服务
+host-suffix, blogspot.kr, 🔍 谷歌服务
+host-suffix, blogspot.jp, 🔍 谷歌服务
+host-suffix, blogspot.dk, 🔍 谷歌服务
+host-suffix, blogspot.is, 🔍 谷歌服务
+host-suffix, blogspot.in, 🔍 谷歌服务
+host-suffix, blogspot.ie, 🔍 谷歌服务
+host-suffix, blogspot.hu, 🔍 谷歌服务
+host-suffix, blogspot.hr, 🔍 谷歌服务
+host-suffix, blogspot.hk, 🔍 谷歌服务
+host-suffix, blogspot.gr, 🔍 谷歌服务
+host-suffix, blogspot.fr, 🔍 谷歌服务
+host-suffix, blogspot.lu, 🔍 谷歌服务
+host-suffix, blogspot.it, 🔍 谷歌服务
+host-suffix, blogspot.cl, 🔍 谷歌服务
+host-suffix, blogspot.cz, 🔍 谷歌服务
+host-suffix, blogspot.cv, 🔍 谷歌服务
+host-suffix, blogblog.com, 🔍 谷歌服务
+host-suffix, blogspot.my, 🔍 谷歌服务
+host-suffix, blogger.com, 🔍 谷歌服务
+host-suffix, blogspot.no, 🔍 谷歌服务
+host-suffix, blogspot.pe, 🔍 谷歌服务
+host-suffix, blogspot.pt, 🔍 谷歌服务
+host-suffix, blogspot.qa, 🔍 谷歌服务
+host-suffix, blogspot.re, 🔍 谷歌服务
+host-suffix, blogspot.ro, 🔍 谷歌服务
+host-suffix, blogspot.rs, 🔍 谷歌服务
+host-suffix, blogspot.ru, 🔍 谷歌服务
+host-suffix, blogspot.se, 🔍 谷歌服务
+host-suffix, blogspot.sg, 🔍 谷歌服务
+host-suffix, blogspot.com, 🔍 谷歌服务
+host-suffix, blogspot.si, 🔍 谷歌服务
+host-suffix, blogspot.sk, 🔍 谷歌服务
+host-suffix, blogspot.sn, 🔍 谷歌服务
+host-suffix, blogspot.td, 🔍 谷歌服务
+host-suffix, blogspot.tw, 🔍 谷歌服务
+host-suffix, blogspot.ug, 🔍 谷歌服务
+host-suffix, blogspot.vn, 🔍 谷歌服务
+host-suffix, blogspot.de, 🔍 谷歌服务
+host-suffix, blogspot.ch, 🔍 谷歌服务
+host-suffix, blogspot.cf, 🔍 谷歌服务
+host-suffix, blogspot.ca, 🔍 谷歌服务
+host-suffix, blogspot.bj, 🔍 谷歌服务
+host-suffix, blogspot.bg, 🔍 谷歌服务
+host-suffix, blogspot.be, 🔍 谷歌服务
+host-suffix, blogspot.ba, 🔍 谷歌服务
+host-suffix, blogspot.am, 🔍 谷歌服务
+host-suffix, blogspot.al, 🔍 谷歌服务
+host-suffix, blogspot.ae, 🔍 谷歌服务
+host-suffix, blogspot.mx, 🔍 谷歌服务
+host-suffix, blogspot.nl, 🔍 谷歌服务
+host-suffix, slides.new, 🔍 谷歌服务
+host-suffix, sheets.new, 🔍 谷歌服务
 host-suffix, youtube.dk, 🔍 谷歌服务
 host-suffix, youtube.de, 🔍 谷歌服务
 host-suffix, youtube.cz, 🔍 谷歌服务
@@ -4326,63 +4383,6 @@ host-suffix, youtube.is, 🔍 谷歌服务
 host-suffix, youtube.it, 🔍 谷歌服务
 host-suffix, youtube.jo, 🔍 谷歌服务
 host-suffix, youtube.jp, 🔍 谷歌服务
-host-suffix, youtube.kr, 🔍 谷歌服务
-host-suffix, youtube.kz, 🔍 谷歌服务
-host-suffix, youtube.la, 🔍 谷歌服务
-host-suffix, youtube.lk, 🔍 谷歌服务
-host-suffix, youtube.lt, 🔍 谷歌服务
-host-suffix, youtube.lu, 🔍 谷歌服务
-host-suffix, youtube.lv, 🔍 谷歌服务
-host-suffix, youtube.ly, 🔍 谷歌服务
-host-suffix, youtube.ma, 🔍 谷歌服务
-host-suffix, youtube.md, 🔍 谷歌服务
-host-suffix, youtube.me, 🔍 谷歌服务
-host-suffix, youtube.mk, 🔍 谷歌服务
-host-suffix, youtube.mn, 🔍 谷歌服务
-host-suffix, youtube.mx, 🔍 谷歌服务
-host-suffix, youtube.my, 🔍 谷歌服务
-host-suffix, slides.new, 🔍 谷歌服务
-host-suffix, youtube.ni, 🔍 谷歌服务
-host-suffix, youtube.nl, 🔍 谷歌服务
-host-suffix, youtube.no, 🔍 谷歌服务
-host-suffix, youtube.pa, 🔍 谷歌服务
-host-suffix, youtube.pe, 🔍 谷歌服务
-host-suffix, youtube.ph, 🔍 谷歌服务
-host-suffix, youtube.pk, 🔍 谷歌服务
-host-suffix, youtube.pl, 🔍 谷歌服务
-host-suffix, youtube.pr, 🔍 谷歌服务
-host-suffix, youtube.pt, 🔍 谷歌服务
-host-suffix, youtube.rs, 🔍 谷歌服务
-host-suffix, youtube.qa, 🔍 谷歌服务
-host-suffix, googlevideo.com, 🔍 谷歌服务
-host-suffix, youtube.ee, 🔍 谷歌服务
-host-suffix, youtube.sa, 🔍 谷歌服务
-host-suffix, youtube.se, 🔍 谷歌服务
-host-suffix, youtube.sg, 🔍 谷歌服务
-host-suffix, youtube.si, 🔍 谷歌服务
-host-suffix, youtube.com, 🔍 谷歌服务
-host-suffix, ggpht.com, 🔍 谷歌服务
-host-suffix, sheets.new, 🔍 谷歌服务
-host-suffix, youtube.sn, 🔍 谷歌服务
-host-suffix, youtube.soy, 🔍 谷歌服务
-host-suffix, youtube.sv, 🔍 谷歌服务
-host-suffix, youtube.tn, 🔍 谷歌服务
-host-suffix, youtube.tv, 🔍 谷歌服务
-host-suffix, youtube.ua, 🔍 谷歌服务
-host-suffix, youtube.ug, 🔍 谷歌服务
-host-suffix, youtube.uy, 🔍 谷歌服务
-host-suffix, youtube.vn, 🔍 谷歌服务
-host-suffix, youtubeeducation.com, 🔍 谷歌服务
-host-suffix, youtubefanfest.com, 🔍 谷歌服务
-host-suffix, youtubegaming.com, 🔍 谷歌服务
-host-suffix, youtubego.com, 🔍 谷歌服务
-host-suffix, youtubego.id, 🔍 谷歌服务
-host-suffix, youtubego.in, 🔍 谷歌服务
-host-suffix, youtubekids.com, 🔍 谷歌服务
-host-suffix, youtubemobilesupport.com, 🔍 谷歌服务
-host-suffix, youtube.co, 🔍 谷歌服务
-host-suffix, youtube.cl, 🔍 谷歌服务
-host-suffix, youtube.ch, 🔍 谷歌服务
 host-suffix, google.dk, 🔍 谷歌服务
 host-suffix, google.dm, 🔍 谷歌服务
 host-suffix, google.dz, 🔍 谷歌服务
@@ -4572,11 +4572,11 @@ host-suffix, googlecapital.com, 🔍 谷歌服务
 host-suffix, googlecert.net, 🔍 谷歌服务
 host-suffix, googlecode.com, 🔍 谷歌服务
 host-suffix, googlecommerce.com, 🔍 谷歌服务
-host-suffix, youtube.cat, 🔍 谷歌服务
-host-suffix, youtube.ca, 🔍 谷歌服务
-host-suffix, youtube.by, 🔍 谷歌服务
-host-suffix, youtube.bo, 🔍 谷歌服务
-host-suffix, youtube.bh, 🔍 谷歌服务
+host-suffix, youtube.kr, 🔍 谷歌服务
+host-suffix, youtube.kz, 🔍 谷歌服务
+host-suffix, youtube.la, 🔍 谷歌服务
+host-suffix, youtube.lk, 🔍 谷歌服务
+host-suffix, youtube.lt, 🔍 谷歌服务
 host-suffix, googledanmark.com, 🔍 谷歌服务
 host-suffix, googledomains.com, 🔍 谷歌服务
 host-suffix, googledrive.com, 🔍 谷歌服务
@@ -4614,7 +4614,7 @@ host-suffix, gvt9.com, 🔍 谷歌服务
 host-suffix, haplorrhini.com, 🔍 谷歌服务
 host-suffix, hdrplusdata.org, 🔍 谷歌服务
 host-suffix, hindiweb.com, 🔍 谷歌服务
-host-suffix, youtube.bg, 🔍 谷歌服务
+host-suffix, youtube.lu, 🔍 谷歌服务
 host-suffix, html5rocks.com, 🔍 谷歌服务
 host-suffix, hwgo.com, 🔍 谷歌服务
 host-suffix, iamremarkable.org, 🔍 谷歌服务
@@ -4679,9 +4679,8 @@ host-suffix, saynow.com, 🔍 谷歌服务
 host-suffix, schemer.com, 🔍 谷歌服务
 host-suffix, screenwisetrends.com, 🔍 谷歌服务
 host-suffix, screenwisetrendspanel.com, 🔍 谷歌服务
-host-suffix, youtube.sk, 🔍 谷歌服务
-host-suffix, google.am, 🔍 谷歌服务
-host-suffix, blogspot.no, 🔍 谷歌服务
+host-suffix, youtube.lv, 🔍 谷歌服务
+host-suffix, youtube.ly, 🔍 谷歌服务
 host-suffix, solveforx.com, 🔍 谷歌服务
 host-suffix, stadia.dev, 🔍 谷歌服务
 host-suffix, stcroixmosquito.com, 🔍 谷歌服务
@@ -4698,7 +4697,7 @@ host-suffix, tensorflow.org, 🔍 谷歌服务
 host-suffix, tfhub.dev, 🔍 谷歌服务
 host-suffix, thecleversense.com, 🔍 谷歌服务
 host-suffix, thegooglestore.com, 🔍 谷歌服务
-host-suffix, youtube.be, 🔍 谷歌服务
+host-suffix, youtube.ma, 🔍 谷歌服务
 host-suffix, thinkquarterly.com, 🔍 谷歌服务
 host-suffix, thinkwithgoogle.com, 🔍 谷歌服务
 host-suffix, tiltbrush.com, 🔍 谷歌服务
@@ -4727,7 +4726,7 @@ host-suffix, whats.new, 🔍 谷歌服务
 host-suffix, widevine.com, 🔍 谷歌服务
 host-suffix, withgoogle.com, 🔍 谷歌服务
 host-suffix, womenwill.com, 🔍 谷歌服务
-host-suffix, youtube.ba, 🔍 谷歌服务
+host-suffix, youtube.md, 🔍 谷歌服务
 host-suffix, womenwill.id, 🔍 谷歌服务
 host-suffix, womenwill.in, 🔍 谷歌服务
 host-suffix, womenwill.mx, 🔍 谷歌服务
@@ -4741,11 +4740,65 @@ host-suffix, xn--gogl-0nd52e.com, 🔍 谷歌服务
 host-suffix, xn--gogl-1nd42e.com, 🔍 谷歌服务
 host-suffix, xplr.co, 🔍 谷歌服务
 host-suffix, zukunftswerkstatt.de, 🔍 谷歌服务
+host-suffix, polymer-project.org, 🔍 谷歌服务
+host-suffix, polymerproject.org, 🔍 谷歌服务
+host-suffix, google.ae, 🔍 谷歌服务
+host-suffix, android.com, 🔍 谷歌服务
+host-suffix, androidify.com, 🔍 谷歌服务
 host-suffix, fastlane.ci, 🔍 谷歌服务
 host-suffix, fastlane.tools, 🔍 谷歌服务
+host-suffix, crashlytics.com, 🔍 谷歌服务
+host-suffix, firebase.com, 🔍 谷歌服务
+host-suffix, firebase.dev, 🔍 谷歌服务
+host-suffix, firebase.io, 🔍 谷歌服务
+host-suffix, firebaseapp.com, 🔍 谷歌服务
+host-suffix, firebaseio.com, 🔍 谷歌服务
+host-suffix, youtube.me, 🔍 谷歌服务
 host-suffix, flutter.dev, 🔍 谷歌服务
 host-suffix, flutterapp.com, 🔍 谷歌服务
 host-suffix, pub.dev, 🔍 谷歌服务
+host-suffix, googleplay.com, 🔍 谷歌服务
+host-suffix, xn--ngstr-lra8j.com, 🔍 谷歌服务
+host-suffix, youtube.mk, 🔍 谷歌服务
+host-suffix, youtube.mn, 🔍 谷歌服务
+host-suffix, youtube.mx, 🔍 谷歌服务
+host-suffix, youtube.my, 🔍 谷歌服务
+host-suffix, youtube.ng, 🔍 谷歌服务
+host-suffix, ai.studio, 🔍 谷歌服务
+host-suffix, deepmind.com, 🔍 谷歌服务
+host-suffix, youtube.ni, 🔍 谷歌服务
+host-suffix, youtube.nl, 🔍 谷歌服务
+host-suffix, youtube.no, 🔍 谷歌服务
+host-suffix, youtube.pa, 🔍 谷歌服务
+host-suffix, youtube.pe, 🔍 谷歌服务
+host-suffix, youtube.ph, 🔍 谷歌服务
+host-suffix, youtube.pk, 🔍 谷歌服务
+host-suffix, youtube.pl, 🔍 谷歌服务
+host-suffix, youtube.pr, 🔍 谷歌服务
+host-suffix, youtube.pt, 🔍 谷歌服务
+host-suffix, youtube.rs, 🔍 谷歌服务
+host-suffix, youtube.qa, 🔍 谷歌服务
+host-suffix, googlevideo.com, 🔍 谷歌服务
+host-suffix, google.am, 🔍 谷歌服务
+host-suffix, youtube.sa, 🔍 谷歌服务
+host-suffix, youtube.se, 🔍 谷歌服务
+host-suffix, youtube.sg, 🔍 谷歌服务
+host-suffix, youtube.si, 🔍 谷歌服务
+host-suffix, youtube.com, 🔍 谷歌服务
+host-suffix, ggpht.com, 🔍 谷歌服务
+host-suffix, kaggle.com, 🔍 谷歌服务
+host-suffix, kaggle.io, 🔍 谷歌服务
+host-suffix, kaggle.net, 🔍 谷歌服务
+host-suffix, kaggleusercontent.com, 🔍 谷歌服务
+host-suffix, deps.dev, 🔍 谷歌服务
+host-suffix, deps.info, 🔍 谷歌服务
+host-suffix, opensourceinsight.dev, 🔍 谷歌服务
+host-suffix, opensourceinsights.dev, 🔍 谷歌服务
+host-suffix, v8.dev, 🔍 谷歌服务
+host-suffix, v8project.org, 🔍 谷歌服务
+host-suffix, dart.dev, 🔍 谷歌服务
+host-suffix, dartlang.org, 🔍 谷歌服务
+host-suffix, dartpad.dev, 🔍 谷歌服务
 host-suffix, go-lang.com, 🔍 谷歌服务
 host-suffix, go-lang.net, 🔍 谷歌服务
 host-suffix, go-lang.org, 🔍 谷歌服务
@@ -4754,29 +4807,9 @@ host-suffix, godoc.org, 🔍 谷歌服务
 host-suffix, golang.com, 🔍 谷歌服务
 host-suffix, golang.net, 🔍 谷歌服务
 host-suffix, golang.org, 🔍 谷歌服务
-host-suffix, googleplay.com, 🔍 谷歌服务
-host-suffix, xn--ngstr-lra8j.com, 🔍 谷歌服务
-host-suffix, youtube.az, 🔍 谷歌服务
-host-suffix, youtube.at, 🔍 谷歌服务
-host-suffix, youtube.am, 🔍 谷歌服务
-host-suffix, youtube.al, 🔍 谷歌服务
-host-suffix, youtube.ae, 🔍 谷歌服务
-host-suffix, deps.dev, 🔍 谷歌服务
-host-suffix, deps.info, 🔍 谷歌服务
-host-suffix, opensourceinsight.dev, 🔍 谷歌服务
-host-suffix, opensourceinsights.dev, 🔍 谷歌服务
-host-suffix, dart.dev, 🔍 谷歌服务
-host-suffix, dartlang.org, 🔍 谷歌服务
-host-suffix, dartpad.dev, 🔍 谷歌服务
-host-suffix, crashlytics.com, 🔍 谷歌服务
-host-suffix, firebase.com, 🔍 谷歌服务
-host-suffix, firebase.dev, 🔍 谷歌服务
-host-suffix, firebase.io, 🔍 谷歌服务
-host-suffix, firebaseapp.com, 🔍 谷歌服务
-host-suffix, firebaseio.com, 🔍 谷歌服务
-host-suffix, yt.be, 🔍 谷歌服务
 host-suffix, charlestonroadregistry.com, 🔍 谷歌服务
 host-suffix, crr.com, 🔍 谷歌服务
+host-suffix, snapseed.com, 🔍 谷歌服务
 host-suffix, get.app, 🔍 谷歌服务
 host-suffix, get.dev, 🔍 谷歌服务
 host-suffix, get.how, 🔍 谷歌服务
@@ -4787,104 +4820,54 @@ host-suffix, hey.boo, 🔍 谷歌服务
 host-suffix, iam.soy, 🔍 谷歌服务
 host-suffix, new.day, 🔍 谷歌服务
 host-suffix, xn--p8j9a0d9c9a.xn--q9jyb4c, 🔍 谷歌服务
-host-suffix, kaggle.com, 🔍 谷歌服务
-host-suffix, kaggle.io, 🔍 谷歌服务
-host-suffix, kaggle.net, 🔍 谷歌服务
-host-suffix, kaggleusercontent.com, 🔍 谷歌服务
-host-suffix, blogspot.nl, 🔍 谷歌服务
-host-suffix, blogspot.mx, 🔍 谷歌服务
-host-suffix, blogspot.ae, 🔍 谷歌服务
-host-suffix, blogspot.al, 🔍 谷歌服务
-host-suffix, blogspot.am, 🔍 谷歌服务
-host-suffix, blogspot.ba, 🔍 谷歌服务
-host-suffix, blogspot.be, 🔍 谷歌服务
-host-suffix, blogspot.bg, 🔍 谷歌服务
-host-suffix, blogspot.bj, 🔍 谷歌服务
-host-suffix, blogspot.ca, 🔍 谷歌服务
-host-suffix, blogspot.cf, 🔍 谷歌服务
-host-suffix, blogspot.ch, 🔍 谷歌服务
-host-suffix, blogspot.de, 🔍 谷歌服务
-host-suffix, blogspot.vn, 🔍 谷歌服务
-host-suffix, blogspot.ug, 🔍 谷歌服务
-host-suffix, blogspot.tw, 🔍 谷歌服务
-host-suffix, blogspot.td, 🔍 谷歌服务
-host-suffix, blogspot.sn, 🔍 谷歌服务
-host-suffix, blogspot.sk, 🔍 谷歌服务
-host-suffix, blogspot.si, 🔍 谷歌服务
-host-suffix, blogspot.com, 🔍 谷歌服务
-host-suffix, blogspot.sg, 🔍 谷歌服务
-host-suffix, blogspot.se, 🔍 谷歌服务
-host-suffix, blogspot.ru, 🔍 谷歌服务
-host-suffix, blogspot.rs, 🔍 谷歌服务
-host-suffix, blogspot.ro, 🔍 谷歌服务
-host-suffix, blogspot.re, 🔍 谷歌服务
-host-suffix, blogspot.qa, 🔍 谷歌服务
-host-suffix, blogspot.pt, 🔍 谷歌服务
-host-suffix, blogspot.pe, 🔍 谷歌服务
-host-suffix, snapseed.com, 🔍 谷歌服务
-host-suffix, blogger.com, 🔍 谷歌服务
-host-suffix, blogspot.my, 🔍 谷歌服务
-host-suffix, blogblog.com, 🔍 谷歌服务
-host-suffix, blogspot.cv, 🔍 谷歌服务
-host-suffix, blogspot.cz, 🔍 谷歌服务
-host-suffix, blogspot.cl, 🔍 谷歌服务
-host-suffix, blogspot.it, 🔍 谷歌服务
-host-suffix, blogspot.lu, 🔍 谷歌服务
-host-suffix, blogspot.fr, 🔍 谷歌服务
-host-suffix, blogspot.gr, 🔍 谷歌服务
-host-suffix, blogspot.hk, 🔍 谷歌服务
-host-suffix, blogspot.hr, 🔍 谷歌服务
-host-suffix, blogspot.hu, 🔍 谷歌服务
-host-suffix, blogspot.ie, 🔍 谷歌服务
-host-suffix, blogspot.in, 🔍 谷歌服务
-host-suffix, blogspot.is, 🔍 谷歌服务
-host-suffix, blogspot.dk, 🔍 谷歌服务
-host-suffix, blogspot.jp, 🔍 谷歌服务
-host-suffix, blogspot.kr, 🔍 谷歌服务
-host-suffix, blogspot.li, 🔍 谷歌服务
-host-suffix, blogspot.lt, 🔍 谷歌服务
-host-suffix, blogspot.fi, 🔍 谷歌服务
-host-suffix, blogspot.md, 🔍 谷歌服务
-host-suffix, blogspot.mk, 🔍 谷歌服务
-host-suffix, youtube-nocookie.com, 🔍 谷歌服务
-host-suffix, youtu.be, 🔍 谷歌服务
-host-suffix, withyoutube.com, 🔍 谷歌服务
-host-suffix, ytimg.com, 🔍 谷歌服务
-host-suffix, youtube.iq, 🔍 谷歌服务
-host-suffix, youtube.ru, 🔍 谷歌服务
 host-suffix, google.ad, 🔍 谷歌服务
-host-suffix, androidify.com, 🔍 谷歌服务
-host-suffix, android.com, 🔍 谷歌服务
-host-suffix, google.ae, 🔍 谷歌服务
-host-suffix, v8project.org, 🔍 谷歌服务
-host-suffix, v8.dev, 🔍 谷歌服务
-host-suffix, polymerproject.org, 🔍 谷歌服务
-host-suffix, polymer-project.org, 🔍 谷歌服务
-host-suffix, deepmind.com, 🔍 谷歌服务
-host-suffix, ai.studio, 🔍 谷歌服务
-host-suffix, youtube.co.ve, 🔍 谷歌服务
-host-suffix, blogspot.co.il, 🔍 谷歌服务
-host-suffix, blogspot.co.ke, 🔍 谷歌服务
-host-suffix, blogspot.co.nz, 🔍 谷歌服务
-host-suffix, youtube.co.ae, 🔍 谷歌服务
-host-suffix, blogspot.co.uk, 🔍 谷歌服务
-host-suffix, blogspot.co.za, 🔍 谷歌服务
-host-suffix, blogspot.com.by, 🔍 谷歌服务
-host-suffix, blogspot.com.ar, 🔍 谷歌服务
-host-suffix, blogspot.com.tr, 🔍 谷歌服务
-host-suffix, blogspot.com.uy, 🔍 谷歌服务
-host-suffix, blogspot.com.au, 🔍 谷歌服务
-host-suffix, blogspot.com.cy, 🔍 谷歌服务
-host-suffix, blogspot.com.ee, 🔍 谷歌服务
-host-suffix, blogspot.com.eg, 🔍 谷歌服务
-host-suffix, blogspot.com.es, 🔍 谷歌服务
-host-suffix, blogspot.com.mt, 🔍 谷歌服务
-host-suffix, blogspot.com.ng, 🔍 谷歌服务
-host-suffix, blogspot.com.co, 🔍 谷歌服务
-host-suffix, blogspot.com.br, 🔍 谷歌服务
-host-suffix, google.co.ve, 🔍 谷歌服务
+host-suffix, youtube.ru, 🔍 谷歌服务
+host-suffix, youtube.iq, 🔍 谷歌服务
+host-suffix, ytimg.com, 🔍 谷歌服务
+host-suffix, withyoutube.com, 🔍 谷歌服务
+host-suffix, youtu.be, 🔍 谷歌服务
+host-suffix, youtube-nocookie.com, 🔍 谷歌服务
+host-suffix, yt.be, 🔍 谷歌服务
+host-suffix, youtube.ae, 🔍 谷歌服务
+host-suffix, youtube.al, 🔍 谷歌服务
+host-suffix, youtube.am, 🔍 谷歌服务
+host-suffix, youtube.at, 🔍 谷歌服务
+host-suffix, youtube.az, 🔍 谷歌服务
+host-suffix, youtube.ba, 🔍 谷歌服务
+host-suffix, youtube.be, 🔍 谷歌服务
+host-suffix, youtube.bg, 🔍 谷歌服务
+host-suffix, youtube.bh, 🔍 谷歌服务
+host-suffix, youtube.bo, 🔍 谷歌服务
+host-suffix, youtube.by, 🔍 谷歌服务
+host-suffix, youtube.ca, 🔍 谷歌服务
+host-suffix, youtube.cat, 🔍 谷歌服务
+host-suffix, youtube.ch, 🔍 谷歌服务
+host-suffix, youtube.cl, 🔍 谷歌服务
+host-suffix, youtube.co, 🔍 谷歌服务
+host-suffix, youtubemobilesupport.com, 🔍 谷歌服务
+host-suffix, youtubekids.com, 🔍 谷歌服务
+host-suffix, youtubego.in, 🔍 谷歌服务
+host-suffix, youtubego.id, 🔍 谷歌服务
+host-suffix, youtubego.com, 🔍 谷歌服务
+host-suffix, youtubegaming.com, 🔍 谷歌服务
+host-suffix, youtubefanfest.com, 🔍 谷歌服务
+host-suffix, youtubeeducation.com, 🔍 谷歌服务
+host-suffix, youtube.vn, 🔍 谷歌服务
+host-suffix, youtube.uy, 🔍 谷歌服务
+host-suffix, youtube.ug, 🔍 谷歌服务
+host-suffix, youtube.ua, 🔍 谷歌服务
+host-suffix, youtube.tv, 🔍 谷歌服务
+host-suffix, youtube.tn, 🔍 谷歌服务
+host-suffix, youtube.sv, 🔍 谷歌服务
+host-suffix, youtube.soy, 🔍 谷歌服务
+host-suffix, youtube.sn, 🔍 谷歌服务
+host-suffix, youtube.sk, 🔍 谷歌服务
+host-suffix, google.co.ck, 🔍 谷歌服务
+host-suffix, google.com.sg, 🔍 谷歌服务
 host-suffix, womenwill.com.br, 🔍 谷歌服务
 host-suffix, thinkquarterly.co.uk, 🔍 谷歌服务
+host-suffix, youtube.com.ee, 🔍 谷歌服务
+host-suffix, youtube.com.om, 🔍 谷歌服务
 host-suffix, howtogetmo.co.uk, 🔍 谷歌服务
 host-suffix, googlecompare.co.uk, 🔍 谷歌服务
 host-suffix, google.com.vn, 🔍 谷歌服务
@@ -4896,7 +4879,7 @@ host-suffix, google.com.tr, 🔍 谷歌服务
 host-suffix, google.com.tj, 🔍 谷歌服务
 host-suffix, google.com.sv, 🔍 谷歌服务
 host-suffix, google.com.sl, 🔍 谷歌服务
-host-suffix, google.com.sg, 🔍 谷歌服务
+host-suffix, youtube.co.tz, 🔍 谷歌服务
 host-suffix, google.com.sb, 🔍 谷歌服务
 host-suffix, google.com.sa, 🔍 谷歌服务
 host-suffix, google.com.qa, 🔍 谷歌服务
@@ -4911,8 +4894,78 @@ host-suffix, google.com.om, 🔍 谷歌服务
 host-suffix, google.com.np, 🔍 谷歌服务
 host-suffix, google.com.ni, 🔍 谷歌服务
 host-suffix, google.com.ng, 🔍 谷歌服务
+host-suffix, youtube.co.zw, 🔍 谷歌服务
+host-suffix, youtube.com.ve, 🔍 谷歌服务
+host-suffix, youtube.com.uy, 🔍 谷歌服务
+host-suffix, youtube.com.ua, 🔍 谷歌服务
+host-suffix, youtube.com.tw, 🔍 谷歌服务
+host-suffix, youtube.com.tr, 🔍 谷歌服务
+host-suffix, youtube.com.tn, 🔍 谷歌服务
+host-suffix, youtube.com.sv, 🔍 谷歌服务
+host-suffix, youtube.com.sg, 🔍 谷歌服务
+host-suffix, youtube.com.sa, 🔍 谷歌服务
+host-suffix, youtube.com.ro, 🔍 谷歌服务
+host-suffix, youtube.com.qa, 🔍 谷歌服务
+host-suffix, youtube.com.py, 🔍 谷歌服务
+host-suffix, youtube.com.pt, 🔍 谷歌服务
+host-suffix, youtube.com.pk, 🔍 谷歌服务
+host-suffix, youtube.com.ph, 🔍 谷歌服务
+host-suffix, youtube.com.pe, 🔍 谷歌服务
+host-suffix, youtube.com.pa, 🔍 谷歌服务
 host-suffix, google.com.na, 🔍 谷歌服务
+host-suffix, youtube.com.ni, 🔍 谷歌服务
+host-suffix, youtube.com.ng, 🔍 谷歌服务
+host-suffix, youtube.com.my, 🔍 谷歌服务
+host-suffix, youtube.com.mx, 🔍 谷歌服务
+host-suffix, youtube.com.mt, 🔍 谷歌服务
+host-suffix, youtube.com.mk, 🔍 谷歌服务
+host-suffix, youtube.com.ly, 🔍 谷歌服务
+host-suffix, youtube.com.lv, 🔍 谷歌服务
+host-suffix, youtube.com.lb, 🔍 谷歌服务
+host-suffix, youtube.com.kw, 🔍 谷歌服务
+host-suffix, youtube.com.jo, 🔍 谷歌服务
+host-suffix, youtube.com.jm, 🔍 谷歌服务
+host-suffix, youtube.com.hr, 🔍 谷歌服务
+host-suffix, youtube.com.hn, 🔍 谷歌服务
+host-suffix, youtube.com.au, 🔍 谷歌服务
+host-suffix, youtube.com.gt, 🔍 谷歌服务
+host-suffix, youtube.com.gr, 🔍 谷歌服务
+host-suffix, youtube.com.gh, 🔍 谷歌服务
+host-suffix, youtube.com.es, 🔍 谷歌服务
+host-suffix, youtube.com.eg, 🔍 谷歌服务
 host-suffix, google.com.my, 🔍 谷歌服务
+host-suffix, youtube.com.ec, 🔍 谷歌服务
+host-suffix, youtube.com.do, 🔍 谷歌服务
+host-suffix, youtube.com.co, 🔍 谷歌服务
+host-suffix, youtube.com.by, 🔍 谷歌服务
+host-suffix, youtube.com.br, 🔍 谷歌服务
+host-suffix, youtube.com.bo, 🔍 谷歌服务
+host-suffix, google.com.gh, 🔍 谷歌服务
+host-suffix, youtube.com.hk, 🔍 谷歌服务
+host-suffix, youtube.com.ar, 🔍 谷歌服务
+host-suffix, youtube.co.za, 🔍 谷歌服务
+host-suffix, youtube.co.ve, 🔍 谷歌服务
+host-suffix, youtube.co.uk, 🔍 谷歌服务
+host-suffix, youtube.co.ug, 🔍 谷歌服务
+host-suffix, youtube.com.az, 🔍 谷歌服务
+host-suffix, youtube.co.th, 🔍 谷歌服务
+host-suffix, youtube.co.nz, 🔍 谷歌服务
+host-suffix, youtube.co.ma, 🔍 谷歌服务
+host-suffix, youtube.co.kr, 🔍 谷歌服务
+host-suffix, youtube.co.ke, 🔍 谷歌服务
+host-suffix, youtube.co.jp, 🔍 谷歌服务
+host-suffix, youtube.co.in, 🔍 谷歌服务
+host-suffix, youtube.co.il, 🔍 谷歌服务
+host-suffix, youtubego.co.id, 🔍 谷歌服务
+host-suffix, youtubego.co.in, 🔍 谷歌服务
+host-suffix, youtube.co.id, 🔍 谷歌服务
+host-suffix, youtubego.com.br, 🔍 谷歌服务
+host-suffix, youtube.co.hu, 🔍 谷歌服务
+host-suffix, youtube.co.cr, 🔍 谷歌服务
+host-suffix, youtube.co.at, 🔍 谷歌服务
+host-suffix, youtube.co.ae, 🔍 谷歌服务
+host-suffix, blogspot.co.at, 🔍 谷歌服务
+host-suffix, blogspot.co.id, 🔍 谷歌服务
 host-suffix, google.com.mx, 🔍 谷歌服务
 host-suffix, google.com.mt, 🔍 谷歌服务
 host-suffix, google.com.mm, 🔍 谷歌服务
@@ -4924,9 +4977,9 @@ host-suffix, google.com.jm, 🔍 谷歌服务
 host-suffix, google.com.hk, 🔍 谷歌服务
 host-suffix, google.com.gt, 🔍 谷歌服务
 host-suffix, google.com.gi, 🔍 谷歌服务
-host-suffix, google.com.gh, 🔍 谷歌服务
+host-suffix, youtube.com.bh, 🔍 谷歌服务
 host-suffix, google.com.fj, 🔍 谷歌服务
-host-suffix, google.com.ag, 🔍 谷歌服务
+host-suffix, google.com.et, 🔍 谷歌服务
 host-suffix, google.com.eg, 🔍 谷歌服务
 host-suffix, google.com.ec, 🔍 谷歌服务
 host-suffix, google.com.do, 🔍 谷歌服务
@@ -4939,16 +4992,16 @@ host-suffix, google.com.bo, 🔍 谷歌服务
 host-suffix, google.com.bn, 🔍 谷歌服务
 host-suffix, google.com.bh, 🔍 谷歌服务
 host-suffix, google.com.bd, 🔍 谷歌服务
-host-suffix, youtube.com.qa, 🔍 谷歌服务
-host-suffix, blogspot.co.id, 🔍 谷歌服务
-host-suffix, blogspot.co.at, 🔍 谷歌服务
-host-suffix, google.com.et, 🔍 谷歌服务
+host-suffix, google.com.au, 🔍 谷歌服务
+host-suffix, google.com.ar, 🔍 谷歌服务
+host-suffix, google.com.ai, 🔍 谷歌服务
+host-suffix, google.com.ag, 🔍 谷歌服务
 host-suffix, google.com.af, 🔍 谷歌服务
 host-suffix, google.co.zw, 🔍 谷歌服务
 host-suffix, google.co.zm, 🔍 谷歌服务
 host-suffix, google.co.za, 🔍 谷歌服务
 host-suffix, google.co.vi, 🔍 谷歌服务
-host-suffix, google.com.ai, 🔍 谷歌服务
+host-suffix, google.co.ve, 🔍 谷歌服务
 host-suffix, google.co.uz, 🔍 谷歌服务
 host-suffix, google.co.uk, 🔍 谷歌服务
 host-suffix, google.co.ug, 🔍 谷歌服务
@@ -4965,80 +5018,27 @@ host-suffix, google.co.in, 🔍 谷歌服务
 host-suffix, google.co.il, 🔍 谷歌服务
 host-suffix, google.co.id, 🔍 谷歌服务
 host-suffix, google.co.cr, 🔍 谷歌服务
-host-suffix, google.co.ck, 🔍 谷歌服务
+host-suffix, youtube.com.bd, 🔍 谷歌服务
 host-suffix, google.co.bw, 🔍 谷歌服务
 host-suffix, google.co.ao, 🔍 谷歌服务
-host-suffix, youtube.co.zw, 🔍 谷歌服务
-host-suffix, youtube.com.ve, 🔍 谷歌服务
-host-suffix, youtube.com.uy, 🔍 谷歌服务
-host-suffix, youtube.com.ua, 🔍 谷歌服务
-host-suffix, youtube.com.tw, 🔍 谷歌服务
-host-suffix, youtube.com.tr, 🔍 谷歌服务
-host-suffix, youtube.com.tn, 🔍 谷歌服务
-host-suffix, youtube.com.sv, 🔍 谷歌服务
-host-suffix, youtube.com.sg, 🔍 谷歌服务
-host-suffix, youtube.com.sa, 🔍 谷歌服务
-host-suffix, youtube.com.ro, 🔍 谷歌服务
-host-suffix, google.com.au, 🔍 谷歌服务
-host-suffix, youtube.com.py, 🔍 谷歌服务
-host-suffix, youtube.com.pt, 🔍 谷歌服务
-host-suffix, youtube.com.pk, 🔍 谷歌服务
-host-suffix, youtube.com.ph, 🔍 谷歌服务
-host-suffix, youtube.com.pe, 🔍 谷歌服务
-host-suffix, youtube.com.pa, 🔍 谷歌服务
-host-suffix, youtube.com.om, 🔍 谷歌服务
-host-suffix, youtube.com.ni, 🔍 谷歌服务
-host-suffix, youtube.com.ng, 🔍 谷歌服务
-host-suffix, youtube.com.my, 🔍 谷歌服务
-host-suffix, youtube.com.mx, 🔍 谷歌服务
-host-suffix, youtube.com.mt, 🔍 谷歌服务
-host-suffix, youtube.com.mk, 🔍 谷歌服务
-host-suffix, youtube.com.ly, 🔍 谷歌服务
-host-suffix, youtube.com.lv, 🔍 谷歌服务
-host-suffix, youtube.com.lb, 🔍 谷歌服务
-host-suffix, youtube.com.kw, 🔍 谷歌服务
-host-suffix, youtube.com.jo, 🔍 谷歌服务
-host-suffix, youtube.com.jm, 🔍 谷歌服务
-host-suffix, youtube.com.hr, 🔍 谷歌服务
-host-suffix, youtube.com.hn, 🔍 谷歌服务
-host-suffix, youtube.com.hk, 🔍 谷歌服务
-host-suffix, youtube.com.gt, 🔍 谷歌服务
-host-suffix, youtube.com.gr, 🔍 谷歌服务
-host-suffix, youtube.com.gh, 🔍 谷歌服务
-host-suffix, youtube.com.es, 🔍 谷歌服务
-host-suffix, youtube.com.eg, 🔍 谷歌服务
-host-suffix, youtube.com.ee, 🔍 谷歌服务
-host-suffix, youtube.com.ec, 🔍 谷歌服务
-host-suffix, youtube.com.do, 🔍 谷歌服务
-host-suffix, youtube.com.co, 🔍 谷歌服务
-host-suffix, youtube.com.by, 🔍 谷歌服务
-host-suffix, youtube.com.br, 🔍 谷歌服务
-host-suffix, youtube.com.bo, 🔍 谷歌服务
-host-suffix, youtube.com.bh, 🔍 谷歌服务
-host-suffix, youtube.com.bd, 🔍 谷歌服务
-host-suffix, youtube.com.az, 🔍 谷歌服务
-host-suffix, youtube.com.au, 🔍 谷歌服务
-host-suffix, youtube.com.ar, 🔍 谷歌服务
-host-suffix, youtube.co.za, 🔍 谷歌服务
-host-suffix, google.com.ar, 🔍 谷歌服务
-host-suffix, youtube.co.uk, 🔍 谷歌服务
-host-suffix, youtube.co.ug, 🔍 谷歌服务
-host-suffix, youtube.co.tz, 🔍 谷歌服务
-host-suffix, youtube.co.th, 🔍 谷歌服务
-host-suffix, youtube.co.nz, 🔍 谷歌服务
-host-suffix, youtube.co.ma, 🔍 谷歌服务
-host-suffix, youtube.co.kr, 🔍 谷歌服务
-host-suffix, youtube.co.ke, 🔍 谷歌服务
-host-suffix, youtube.co.jp, 🔍 谷歌服务
-host-suffix, youtube.co.in, 🔍 谷歌服务
-host-suffix, youtube.co.il, 🔍 谷歌服务
-host-suffix, youtubego.co.id, 🔍 谷歌服务
-host-suffix, youtubego.co.in, 🔍 谷歌服务
-host-suffix, youtube.co.id, 🔍 谷歌服务
-host-suffix, youtubego.com.br, 🔍 谷歌服务
-host-suffix, youtube.co.hu, 🔍 谷歌服务
-host-suffix, youtube.co.cr, 🔍 谷歌服务
-host-suffix, youtube.co.at, 🔍 谷歌服务
+host-suffix, blogspot.com.br, 🔍 谷歌服务
+host-suffix, blogspot.com.co, 🔍 谷歌服务
+host-suffix, blogspot.com.ng, 🔍 谷歌服务
+host-suffix, blogspot.com.mt, 🔍 谷歌服务
+host-suffix, blogspot.com.es, 🔍 谷歌服务
+host-suffix, blogspot.com.eg, 🔍 谷歌服务
+host-suffix, blogspot.com.ee, 🔍 谷歌服务
+host-suffix, blogspot.com.cy, 🔍 谷歌服务
+host-suffix, blogspot.com.au, 🔍 谷歌服务
+host-suffix, blogspot.com.uy, 🔍 谷歌服务
+host-suffix, blogspot.com.tr, 🔍 谷歌服务
+host-suffix, blogspot.com.ar, 🔍 谷歌服务
+host-suffix, blogspot.com.by, 🔍 谷歌服务
+host-suffix, blogspot.co.za, 🔍 谷歌服务
+host-suffix, blogspot.co.uk, 🔍 谷歌服务
+host-suffix, blogspot.co.nz, 🔍 谷歌服务
+host-suffix, blogspot.co.ke, 🔍 谷歌服务
+host-suffix, blogspot.co.il, 🔍 谷歌服务
 host-suffix, google.cn, 🔍 谷歌服务
 host-suffix, g.cn, 🔍 谷歌服务
 host-suffix, gkecnapps.cn, 🔍 谷歌服务
@@ -5204,19 +5204,12 @@ host, www-googletagmanager.l.google.com, 🔍 谷歌服务
 host, www.destinationurl.com, 🔍 谷歌服务
 host, www.gstatic.com, 🔍 谷歌服务
 host, www.pxcc.com, 🔍 谷歌服务
-host, redirector.c.play.google.com, 🔍 谷歌服务
-host, alt1-mtalk.google.com, 🔍 谷歌服务
-host, alt2-mtalk.google.com, 🔍 谷歌服务
-host, alt3-mtalk.google.com, 🔍 谷歌服务
-host, alt4-mtalk.google.com, 🔍 谷歌服务
-host, alt5-mtalk.google.com, 🔍 谷歌服务
-host, alt6-mtalk.google.com, 🔍 谷歌服务
-host, mtalk.google.com, 🔍 谷歌服务
 host, crashlyticsreports-pa.googleapis.com, 🔍 谷歌服务
 host, firebase-settings.crashlytics.com, 🔍 谷歌服务
 host, firebaselogging-pa.googleapis.com, 🔍 谷歌服务
 host, firebaselogging.googleapis.com, 🔍 谷歌服务
 host, update.crashlytics.com, 🔍 谷歌服务
+host, redirector.c.play.google.com, 🔍 谷歌服务
 host, pki-goog.l.google.com, 🔍 谷歌服务
 host, c.pki.goog, 🔍 谷歌服务
 host, i.pki.goog, 🔍 谷歌服务
@@ -5226,6 +5219,13 @@ host, crls.pki.goog, 🔍 谷歌服务
 host, ocsp.pki.goog, 🔍 谷歌服务
 host-suffix, ggpht.cn, 🔍 谷歌服务
 host-suffix, ads.youtube.com, 🔍 谷歌服务
+host, alt1-mtalk.google.com, 🔍 谷歌服务
+host, alt2-mtalk.google.com, 🔍 谷歌服务
+host, alt3-mtalk.google.com, 🔍 谷歌服务
+host, alt4-mtalk.google.com, 🔍 谷歌服务
+host, alt5-mtalk.google.com, 🔍 谷歌服务
+host, alt6-mtalk.google.com, 🔍 谷歌服务
+host, mtalk.google.com, 🔍 谷歌服务
 # microsoft
 host, img-prod-cms-rt-microsoft-com.akamaized.net, Ⓜ️ 微软服务
 host, img-s-msn-com.akamaized.net, Ⓜ️ 微软服务
@@ -5234,10 +5234,6 @@ host, officecdn-microsoft-com.akamaized.net, Ⓜ️ 微软服务
 host, statics-marketingsites-eas-ms-com.akamaized.net, Ⓜ️ 微软服务
 host, statics-marketingsites-eus-ms-com.akamaized.net, Ⓜ️ 微软服务
 host, statics-marketingsites-wcus-ms-com.akamaized.net, Ⓜ️ 微软服务
-host, prodforza.blob.core.windows.net, Ⓜ️ 微软服务
-host, azure.microsoft.com, Ⓜ️ 微软服务
-host, azuremarketplace.microsoft.com, Ⓜ️ 微软服务
-host, location.microsoft.com, Ⓜ️ 微软服务
 host, github-api.arkoselabs.com, Ⓜ️ 微软服务
 host, github-cloud.s3.amazonaws.com, Ⓜ️ 微软服务
 host, github-production-release-asset-2e65be.s3.amazonaws.com, Ⓜ️ 微软服务
@@ -5292,20 +5288,22 @@ host, mscrl.microsoft.com, Ⓜ️ 微软服务
 host, ocsp.microsoft.com, Ⓜ️ 微软服务
 host, oneocsp.microsoft.com, Ⓜ️ 微软服务
 host, www.microsoft.com, Ⓜ️ 微软服务
+host, prodforza.blob.core.windows.net, Ⓜ️ 微软服务
+host, azure.microsoft.com, Ⓜ️ 微软服务
+host, azuremarketplace.microsoft.com, Ⓜ️ 微软服务
+host, location.microsoft.com, Ⓜ️ 微软服务
 host-suffix, microsoft, Ⓜ️ 微软服务
 host-suffix, hotmail, Ⓜ️ 微软服务
 host-suffix, office, Ⓜ️ 微软服务
 host-suffix, skype, Ⓜ️ 微软服务
 host-suffix, windows, Ⓜ️ 微软服务
-host-suffix, onedrive, Ⓜ️ 微软服务
-host-suffix, onedriveupdater, Ⓜ️ 微软服务
 host-suffix, bing, Ⓜ️ 微软服务
 host-suffix, azure, Ⓜ️ 微软服务
 host-suffix, xbox, Ⓜ️ 微软服务
-host-suffix, sharepoint.cn, Ⓜ️ 微软服务
-host-suffix, msgamesresearch.com, Ⓜ️ 微软服务
-host-suffix, microsoft.ch, Ⓜ️ 微软服务
-host-suffix, microsoft.cl, Ⓜ️ 微软服务
+host-suffix, onedriveupdater, Ⓜ️ 微软服务
+host-suffix, onedrive, Ⓜ️ 微软服务
+host-suffix, git.io, Ⓜ️ 微软服务
+host-suffix, mshome.net, Ⓜ️ 微软服务
 host-suffix, microsoft.com, Ⓜ️ 微软服务
 host-suffix, microsoft.cz, Ⓜ️ 微软服务
 host-suffix, microsoft.de, Ⓜ️ 微软服务
@@ -5454,9 +5452,9 @@ host-suffix, msfteducation.ca, Ⓜ️ 微软服务
 host-suffix, msftncsi.com, Ⓜ️ 微软服务
 host-suffix, msftnet.org, Ⓜ️ 微软服务
 host-suffix, msftstatic.com, Ⓜ️ 微软服务
-host-suffix, start.com, Ⓜ️ 微软服务
+host-suffix, msgamesresearch.com, Ⓜ️ 微软服务
 host-suffix, msgamestudios.com, Ⓜ️ 微软服务
-host-suffix, mshome.net, Ⓜ️ 微软服务
+host-suffix, github.community, Ⓜ️ 微软服务
 host-suffix, msidentity.com, Ⓜ️ 微软服务
 host-suffix, msocdn.com, Ⓜ️ 微软服务
 host-suffix, msturing.org, Ⓜ️ 微软服务
@@ -5469,9 +5467,9 @@ host-suffix, o365weve-ppe.com, Ⓜ️ 微软服务
 host-suffix, o365weve.com, Ⓜ️ 微软服务
 host-suffix, office.com, Ⓜ️ 微软服务
 host-suffix, office.net, Ⓜ️ 微软服务
-host-suffix, microsoftstart.com, Ⓜ️ 微软服务
+host-suffix, office365.com, Ⓜ️ 微软服务
 host-suffix, onenote.com, Ⓜ️ 微软服务
-host-suffix, onenote.net, Ⓜ️ 微软服务
+host-suffix, github.com, Ⓜ️ 微软服务
 host-suffix, onestore.ms, Ⓜ️ 微软服务
 host-suffix, opticsforthecloud.net, Ⓜ️ 微软服务
 host-suffix, outingsapp.com, Ⓜ️ 微软服务
@@ -5535,21 +5533,127 @@ host-suffix, windowsupdate.com, Ⓜ️ 微软服务
 host-suffix, winhec.com, Ⓜ️ 微软服务
 host-suffix, winhec.net, Ⓜ️ 微软服务
 host-suffix, yammer.com, Ⓜ️ 微软服务
-host-suffix, msnkids.com, Ⓜ️ 微软服务
+host-suffix, atom.io, Ⓜ️ 微软服务
+host-suffix, dependabot.com, Ⓜ️ 微软服务
+host-suffix, copilot.com, Ⓜ️ 微软服务
+host-suffix, copilot-stg.com, Ⓜ️ 微软服务
+host-suffix, gh.io, Ⓜ️ 微软服务
+host-suffix, ghcr.io, Ⓜ️ 微软服务
+host-suffix, ghe.com, Ⓜ️ 微软服务
+host-suffix, microsoft.ch, Ⓜ️ 微软服务
+host-suffix, github.ai, Ⓜ️ 微软服务
+host-suffix, github.blog, Ⓜ️ 微软服务
+host-suffix, github.career, Ⓜ️ 微软服务
+host-suffix, onenote.net, Ⓜ️ 微软服务
+host-suffix, microsoft.cl, Ⓜ️ 微软服务
+host-suffix, githubassets.com, Ⓜ️ 微软服务
+host-suffix, github.io, Ⓜ️ 微软服务
+host-suffix, githubapp.com, Ⓜ️ 微软服务
+host-suffix, github.dev, Ⓜ️ 微软服务
+host-suffix, githubhackathon.com, Ⓜ️ 微软服务
+host-suffix, githubnext.com, Ⓜ️ 微软服务
+host-suffix, githubpreview.dev, Ⓜ️ 微软服务
+host-suffix, githubstatus.com, Ⓜ️ 微软服务
+host-suffix, githubsupport.com, Ⓜ️ 微软服务
+host-suffix, githubuniverse.com, Ⓜ️ 微软服务
+host-suffix, githubusercontent.com, Ⓜ️ 微软服务
+host-suffix, myoctocat.com, Ⓜ️ 微软服务
+host-suffix, octocaptcha.com, Ⓜ️ 微软服务
+host-suffix, opensource.guide, Ⓜ️ 微软服务
+host-suffix, repo.new, Ⓜ️ 微软服务
+host-suffix, thegithubshop.com, Ⓜ️ 微软服务
+host-suffix, githubcopilot.com, Ⓜ️ 微软服务
+host-suffix, npm.community, Ⓜ️ 微软服务
+host-suffix, npmjs.com, Ⓜ️ 微软服务
+host-suffix, npmjs.org, Ⓜ️ 微软服务
+host-suffix, adaptivecards.io, Ⓜ️ 微软服务
+host-suffix, api-extractor.com, Ⓜ️ 微软服务
+host-suffix, apisof.net, Ⓜ️ 微软服务
+host-suffix, appcenter.ms, Ⓜ️ 微软服务
+host-suffix, blazor.net, Ⓜ️ 微软服务
+host-suffix, botframework.com, Ⓜ️ 微软服务
+host-suffix, codethemicrobit.com, Ⓜ️ 微软服务
+host-suffix, devopsassessment.net, Ⓜ️ 微软服务
+host-suffix, dot.net, Ⓜ️ 微软服务
+host-suffix, gamesstack.com, Ⓜ️ 微软服务
+host-suffix, graphengine.io, Ⓜ️ 微软服务
+host-suffix, insiderdevtour.com, Ⓜ️ 微软服务
+host-suffix, jwt.ms, Ⓜ️ 微软服务
+host-suffix, microbit.org, Ⓜ️ 微软服务
+host-suffix, microsoftadc.com, Ⓜ️ 微软服务
+host-suffix, microsoftgamestack.com, Ⓜ️ 微软服务
+host-suffix, microsoftiotinsiderlabs.com, Ⓜ️ 微软服务
+host-suffix, microsoftreactor.info, Ⓜ️ 微软服务
+host-suffix, microsoftreactor.net, Ⓜ️ 微软服务
+host-suffix, microsoftreactor.org, Ⓜ️ 微软服务
+host-suffix, microsoftsilverlight.com, Ⓜ️ 微软服务
+host-suffix, microsoftsilverlight.net, Ⓜ️ 微软服务
+host-suffix, microsoftsilverlight.org, Ⓜ️ 微软服务
+host-suffix, microsoftsqlserver.com, Ⓜ️ 微软服务
+host-suffix, mmdnn.com, Ⓜ️ 微软服务
+host-suffix, mono-project.com, Ⓜ️ 微软服务
+host-suffix, msdn.com, Ⓜ️ 微软服务
+host-suffix, msinnovationchallenge.com, Ⓜ️ 微软服务
+host-suffix, mspairlift.com, Ⓜ️ 微软服务
+host-suffix, msropendata.com, Ⓜ️ 微软服务
+host-suffix, nuget.org, Ⓜ️ 微软服务
+host-suffix, nugettest.org, Ⓜ️ 微软服务
+host-suffix, opentranslatorstothings.org, Ⓜ️ 微软服务
+host-suffix, poshtestgallery.com, Ⓜ️ 微软服务
+host-suffix, pwabuilder.com, Ⓜ️ 微软服务
+host-suffix, sankie.net, Ⓜ️ 微软服务
+host-suffix, sqlserveronlinux.com, Ⓜ️ 微软服务
+host-suffix, timelinestoryteller.com, Ⓜ️ 微软服务
+host-suffix, uwpcommunitytoolkit.com, Ⓜ️ 微软服务
+host-suffix, vfsforgit.com, Ⓜ️ 微软服务
+host-suffix, vfsforgit.org, Ⓜ️ 微软服务
+host-suffix, visualstudio-staging.com, Ⓜ️ 微软服务
+host-suffix, visualstudio.co, Ⓜ️ 微软服务
+host-suffix, visualstudio.com, Ⓜ️ 微软服务
+host-suffix, visualstudio.eu, Ⓜ️ 微软服务
+host-suffix, visualstudio.net, Ⓜ️ 微软服务
+host-suffix, vsassets.io, Ⓜ️ 微软服务
+host-suffix, vscode-cdn.net, Ⓜ️ 微软服务
+host-suffix, vscode-unpkg.net, Ⓜ️ 微软服务
+host-suffix, vscode-webview.net, Ⓜ️ 微软服务
+host-suffix, vscode.dev, Ⓜ️ 微软服务
+host-suffix, vscodeedu.app, Ⓜ️ 微软服务
+host-suffix, vscodeedu.com, Ⓜ️ 微软服务
+host-suffix, xamarin.com, Ⓜ️ 微软服务
+host-suffix, sprinklesapp.com, Ⓜ️ 微软服务
+host-suffix, renovacionoffice.com, Ⓜ️ 微软服务
+host-suffix, office365tw.com, Ⓜ️ 微软服务
+host-suffix, msocsp.com, Ⓜ️ 微软服务
+host-suffix, microsoftnews.cc, Ⓜ️ 微软服务
+host-suffix, microsoftnews.com, Ⓜ️ 微软服务
+host-suffix, microsoftnews.net, Ⓜ️ 微软服务
+host-suffix, microsoftnews.org, Ⓜ️ 微软服务
+host-suffix, microsoftnewsforkids.com, Ⓜ️ 微软服务
+host-suffix, microsoftnewsforkids.net, Ⓜ️ 微软服务
+host-suffix, microsoftnewsforkids.org, Ⓜ️ 微软服务
+host-suffix, microsoftnewskids.com, Ⓜ️ 微软服务
+host-suffix, microsoftnewskids.net, Ⓜ️ 微软服务
+host-suffix, microsoftnewskids.org, Ⓜ️ 微软服务
+host-suffix, msn.com, Ⓜ️ 微软服务
+host-suffix, msnewskids.com, Ⓜ️ 微软服务
+host-suffix, msnewskids.net, Ⓜ️ 微软服务
 host-suffix, msnewskids.org, Ⓜ️ 微软服务
-host-suffix, onedrive.com, Ⓜ️ 微软服务
+host-suffix, msnkids.com, Ⓜ️ 微软服务
+host-suffix, microsoftstart.com, Ⓜ️ 微软服务
+host-suffix, start.com, Ⓜ️ 微软服务
+host-suffix, microsoft.cat, Ⓜ️ 微软服务
 host-suffix, microsoft.ca, Ⓜ️ 微软服务
+host-suffix, onedrive.com, Ⓜ️ 微软服务
+host-suffix, sharepoint.cn, Ⓜ️ 微软服务
 host-suffix, livefilestore.com, Ⓜ️ 微软服务
 host-suffix, 1drv.com, Ⓜ️ 微软服务
-host-suffix, office365.com, Ⓜ️ 微软服务
-host-suffix, microsoft.cat, Ⓜ️ 微软服务
-host-suffix, msnewskids.net, Ⓜ️ 微软服务
-host-suffix, msnewskids.com, Ⓜ️ 微软服务
-host-suffix, msn.com, Ⓜ️ 微软服务
-host-suffix, microsoftnewskids.org, Ⓜ️ 微软服务
-host-suffix, microsoftnewskids.net, Ⓜ️ 微软服务
-host-suffix, microsoftnewskids.com, Ⓜ️ 微软服务
-host-suffix, microsoftnewsforkids.org, Ⓜ️ 微软服务
+host-suffix, microsoftcloudsummit.com, Ⓜ️ 微软服务
+host-suffix, msunlimitedcloudsummit.com, Ⓜ️ 微软服务
+host-suffix, microsoft-give.com, Ⓜ️ 微软服务
+host-suffix, microsoftmxfilantropia.com, Ⓜ️ 微软服务
+host-suffix, microsoftlatamholiday.com, Ⓜ️ 微软服务
+host-suffix, microsoftdiplomados.com, Ⓜ️ 微软服务
+host-suffix, office365love.com, Ⓜ️ 微软服务
 host-suffix, microsoft.by, Ⓜ️ 微软服务
 host-suffix, gamepass.com, Ⓜ️ 微软服务
 host-suffix, orithegame.com, Ⓜ️ 微软服务
@@ -5628,7 +5732,6 @@ host-suffix, azuresmartspaces.net, Ⓜ️ 微软服务
 host-suffix, azurestackvalidation.com, Ⓜ️ 微软服务
 host-suffix, azurestaticapps.net, Ⓜ️ 微软服务
 host-suffix, azurewebsites.net, Ⓜ️ 微软服务
-host-suffix, botframework.com, Ⓜ️ 微软服务
 host-suffix, cosmosdb.info, Ⓜ️ 微软服务
 host-suffix, cosmosdb.net, Ⓜ️ 微软服务
 host-suffix, devopsms.com, Ⓜ️ 微软服务
@@ -5667,115 +5770,12 @@ host-suffix, dictate.ms, Ⓜ️ 微软服务
 host-suffix, bing.com, Ⓜ️ 微软服务
 host-suffix, bing.net, Ⓜ️ 微软服务
 host-suffix, masalladeloslimites.com, Ⓜ️ 微软服务
-host-suffix, office365love.com, Ⓜ️ 微软服务
-host-suffix, microsoftdiplomados.com, Ⓜ️ 微软服务
-host-suffix, microsoftlatamholiday.com, Ⓜ️ 微软服务
-host-suffix, microsoftmxfilantropia.com, Ⓜ️ 微软服务
-host-suffix, microsoft-give.com, Ⓜ️ 微软服务
-host-suffix, msunlimitedcloudsummit.com, Ⓜ️ 微软服务
-host-suffix, microsoftcloudsummit.com, Ⓜ️ 微软服务
-host-suffix, office365tw.com, Ⓜ️ 微软服务
-host-suffix, renovacionoffice.com, Ⓜ️ 微软服务
-host-suffix, sprinklesapp.com, Ⓜ️ 微软服务
-host-suffix, copilot-stg.com, Ⓜ️ 微软服务
-host-suffix, copilot.com, Ⓜ️ 微软服务
-host-suffix, microsoftnewsforkids.net, Ⓜ️ 微软服务
-host-suffix, microsoftnewsforkids.com, Ⓜ️ 微软服务
-host-suffix, atom.io, Ⓜ️ 微软服务
-host-suffix, dependabot.com, Ⓜ️ 微软服务
-host-suffix, gh.io, Ⓜ️ 微软服务
-host-suffix, ghcr.io, Ⓜ️ 微软服务
-host-suffix, ghe.com, Ⓜ️ 微软服务
-host-suffix, git.io, Ⓜ️ 微软服务
-host-suffix, github.ai, Ⓜ️ 微软服务
-host-suffix, github.blog, Ⓜ️ 微软服务
-host-suffix, github.career, Ⓜ️ 微软服务
-host-suffix, github.com, Ⓜ️ 微软服务
-host-suffix, github.community, Ⓜ️ 微软服务
-host-suffix, github.dev, Ⓜ️ 微软服务
-host-suffix, github.io, Ⓜ️ 微软服务
-host-suffix, githubapp.com, Ⓜ️ 微软服务
-host-suffix, githubassets.com, Ⓜ️ 微软服务
-host-suffix, githubhackathon.com, Ⓜ️ 微软服务
-host-suffix, githubnext.com, Ⓜ️ 微软服务
-host-suffix, githubpreview.dev, Ⓜ️ 微软服务
-host-suffix, githubstatus.com, Ⓜ️ 微软服务
-host-suffix, githubsupport.com, Ⓜ️ 微软服务
-host-suffix, githubuniverse.com, Ⓜ️ 微软服务
-host-suffix, githubusercontent.com, Ⓜ️ 微软服务
-host-suffix, myoctocat.com, Ⓜ️ 微软服务
-host-suffix, octocaptcha.com, Ⓜ️ 微软服务
-host-suffix, opensource.guide, Ⓜ️ 微软服务
-host-suffix, repo.new, Ⓜ️ 微软服务
-host-suffix, thegithubshop.com, Ⓜ️ 微软服务
-host-suffix, npm.community, Ⓜ️ 微软服务
-host-suffix, npmjs.com, Ⓜ️ 微软服务
-host-suffix, npmjs.org, Ⓜ️ 微软服务
-host-suffix, githubcopilot.com, Ⓜ️ 微软服务
-host-suffix, adaptivecards.io, Ⓜ️ 微软服务
-host-suffix, api-extractor.com, Ⓜ️ 微软服务
-host-suffix, apisof.net, Ⓜ️ 微软服务
-host-suffix, appcenter.ms, Ⓜ️ 微软服务
-host-suffix, blazor.net, Ⓜ️ 微软服务
-host-suffix, codethemicrobit.com, Ⓜ️ 微软服务
-host-suffix, devopsassessment.net, Ⓜ️ 微软服务
-host-suffix, dot.net, Ⓜ️ 微软服务
-host-suffix, gamesstack.com, Ⓜ️ 微软服务
-host-suffix, graphengine.io, Ⓜ️ 微软服务
-host-suffix, insiderdevtour.com, Ⓜ️ 微软服务
-host-suffix, jwt.ms, Ⓜ️ 微软服务
-host-suffix, microbit.org, Ⓜ️ 微软服务
-host-suffix, microsoftadc.com, Ⓜ️ 微软服务
-host-suffix, microsoftgamestack.com, Ⓜ️ 微软服务
-host-suffix, microsoftiotinsiderlabs.com, Ⓜ️ 微软服务
-host-suffix, microsoftreactor.info, Ⓜ️ 微软服务
-host-suffix, microsoftreactor.net, Ⓜ️ 微软服务
-host-suffix, microsoftreactor.org, Ⓜ️ 微软服务
-host-suffix, microsoftsilverlight.com, Ⓜ️ 微软服务
-host-suffix, microsoftsilverlight.net, Ⓜ️ 微软服务
-host-suffix, microsoftsilverlight.org, Ⓜ️ 微软服务
-host-suffix, microsoftsqlserver.com, Ⓜ️ 微软服务
-host-suffix, mmdnn.com, Ⓜ️ 微软服务
-host-suffix, mono-project.com, Ⓜ️ 微软服务
-host-suffix, msdn.com, Ⓜ️ 微软服务
-host-suffix, msinnovationchallenge.com, Ⓜ️ 微软服务
-host-suffix, mspairlift.com, Ⓜ️ 微软服务
-host-suffix, msropendata.com, Ⓜ️ 微软服务
-host-suffix, nuget.org, Ⓜ️ 微软服务
-host-suffix, nugettest.org, Ⓜ️ 微软服务
-host-suffix, opentranslatorstothings.org, Ⓜ️ 微软服务
-host-suffix, poshtestgallery.com, Ⓜ️ 微软服务
-host-suffix, pwabuilder.com, Ⓜ️ 微软服务
-host-suffix, sankie.net, Ⓜ️ 微软服务
-host-suffix, sqlserveronlinux.com, Ⓜ️ 微软服务
-host-suffix, timelinestoryteller.com, Ⓜ️ 微软服务
-host-suffix, uwpcommunitytoolkit.com, Ⓜ️ 微软服务
-host-suffix, vfsforgit.com, Ⓜ️ 微软服务
-host-suffix, vfsforgit.org, Ⓜ️ 微软服务
-host-suffix, visualstudio-staging.com, Ⓜ️ 微软服务
-host-suffix, visualstudio.co, Ⓜ️ 微软服务
-host-suffix, visualstudio.com, Ⓜ️ 微软服务
-host-suffix, visualstudio.eu, Ⓜ️ 微软服务
-host-suffix, visualstudio.net, Ⓜ️ 微软服务
-host-suffix, vsassets.io, Ⓜ️ 微软服务
-host-suffix, vscode-cdn.net, Ⓜ️ 微软服务
-host-suffix, vscode-unpkg.net, Ⓜ️ 微软服务
-host-suffix, vscode-webview.net, Ⓜ️ 微软服务
-host-suffix, vscode.dev, Ⓜ️ 微软服务
-host-suffix, vscodeedu.app, Ⓜ️ 微软服务
-host-suffix, vscodeedu.com, Ⓜ️ 微软服务
-host-suffix, xamarin.com, Ⓜ️ 微软服务
-host-suffix, microsoftnews.org, Ⓜ️ 微软服务
-host-suffix, msocsp.com, Ⓜ️ 微软服务
-host-suffix, microsoftnews.cc, Ⓜ️ 微软服务
-host-suffix, microsoftnews.com, Ⓜ️ 微软服务
-host-suffix, microsoftnews.net, Ⓜ️ 微软服务
 host-suffix, skype-edf.akadns.net, Ⓜ️ 微软服务
 host-suffix, skypedata.akadns.net, Ⓜ️ 微软服务
 host-suffix, visualstudio.co.uk, Ⓜ️ 微软服务
-host-suffix, spoprod-a.akamaihd.net, Ⓜ️ 微软服务
 host-suffix, microsoftstore.com.hk, Ⓜ️ 微软服务
 host-suffix, live.com.au, Ⓜ️ 微软服务
+host-suffix, spoprod-a.akamaihd.net, Ⓜ️ 微软服务
 host-suffix, applicationinsights.io, Ⓜ️ 微软服务
 host-suffix, applicationinsights.net, Ⓜ️ 微软服务
 host-suffix, aria.ms, Ⓜ️ 微软服务
@@ -5867,6 +5867,21 @@ host, vlportal.download.prss.microsoft.com, Ⓜ️ 微软服务
 host, volic.download.prss.microsoft.com, Ⓜ️ 微软服务
 host, vz.download.prss.microsoft.com, Ⓜ️ 微软服务
 host, windbg.download.prss.microsoft.com, Ⓜ️ 微软服务
+host-suffix, cafe.github.com, Ⓜ️ 微软服务
+host-suffix, collector.github.com, Ⓜ️ 微软服务
+host, copilot-telemetry-service.githubusercontent.com, Ⓜ️ 微软服务
+host, copilot-telemetry.githubusercontent.com, Ⓜ️ 微软服务
+host-suffix, microsoftreactor.cn, Ⓜ️ 微软服务
+host-suffix, microsoftreactor.com.cn, Ⓜ️ 微软服务
+host-suffix, reactorms.com.cn, Ⓜ️ 微软服务
+host, dc.services.visualstudio.com, Ⓜ️ 微软服务
+host, download.visualstudio.microsoft.com, Ⓜ️ 微软服务
+host, rt.services.visualstudio.com, Ⓜ️ 微软服务
+host, vscode.download.prss.microsoft.com, Ⓜ️ 微软服务
+host-suffix, microsoftnews.cn, Ⓜ️ 微软服务
+host-suffix, msn.cn, Ⓜ️ 微软服务
+host-suffix, browser.events.data.msn.cn, Ⓜ️ 微软服务
+host-suffix, browser.events.data.msn.com, Ⓜ️ 微软服务
 host-suffix, xboxlive.cn, Ⓜ️ 微软服务
 host-suffix, 21vbc.com, Ⓜ️ 微软服务
 host-suffix, 21vbluecloud.com, Ⓜ️ 微软服务
@@ -5969,30 +5984,11 @@ host-suffix, ditu.live.com, Ⓜ️ 微软服务
 host-suffix, r.bing.com, Ⓜ️ 微软服务
 host-suffix, th.bing.com, Ⓜ️ 微软服务
 host, bj1.api.bing.com, Ⓜ️ 微软服务
-host-suffix, cafe.github.com, Ⓜ️ 微软服务
-host-suffix, collector.github.com, Ⓜ️ 微软服务
-host, copilot-telemetry-service.githubusercontent.com, Ⓜ️ 微软服务
-host, copilot-telemetry.githubusercontent.com, Ⓜ️ 微软服务
-host-suffix, microsoftreactor.cn, Ⓜ️ 微软服务
-host-suffix, microsoftreactor.com.cn, Ⓜ️ 微软服务
-host-suffix, reactorms.com.cn, Ⓜ️ 微软服务
-host, dc.services.visualstudio.com, Ⓜ️ 微软服务
-host, download.visualstudio.microsoft.com, Ⓜ️ 微软服务
-host, rt.services.visualstudio.com, Ⓜ️ 微软服务
-host, vscode.download.prss.microsoft.com, Ⓜ️ 微软服务
-host-suffix, microsoftnews.cn, Ⓜ️ 微软服务
-host-suffix, msn.cn, Ⓜ️ 微软服务
-host-suffix, browser.events.data.msn.cn, Ⓜ️ 微软服务
-host-suffix, browser.events.data.msn.com, Ⓜ️ 微软服务
 # apple
 host, apple.com.akadns.net, 🍏 苹果服务
 host, configuration-lb.ls-apple.com.akadns.net, 🍏 苹果服务
 host, push-apple.com.akadns.net, 🍏 苹果服务
-host, notary-submissions-prod.s3-accelerate.amazonaws.com, 🍏 苹果服务
-host, notary-submissions-prod.s3.us-west-2.amazonaws.com, 🍏 苹果服务
-host, appleworldwidedeveloper.hb-api.omtrdc.net, 🍏 苹果服务
-host, appleworldwidedeveloper.sc.omtrdc.net, 🍏 苹果服务
-host, p-events-delivery.akamaized.net, 🍏 苹果服务
+host, www-cdn.icloud.com.akadns.net, 🍏 苹果服务
 host, apple-tv-plus-press.apple.com, 🍏 苹果服务
 host, hls-amt.itunes.apple.com, 🍏 苹果服务
 host, hls.itunes.apple.com, 🍏 苹果服务
@@ -6001,10 +5997,14 @@ host, play-edge.itunes.apple.com, 🍏 苹果服务
 host, tv.applemusic.com, 🍏 苹果服务
 host, uts-api.itunes.apple.com, 🍏 苹果服务
 host, beatselectronicsllc.tt.omtrdc.net, 🍏 苹果服务
-host, www-cdn.icloud.com.akadns.net, 🍏 苹果服务
+host, notary-submissions-prod.s3-accelerate.amazonaws.com, 🍏 苹果服务
+host, notary-submissions-prod.s3.us-west-2.amazonaws.com, 🍏 苹果服务
+host, appleworldwidedeveloper.hb-api.omtrdc.net, 🍏 苹果服务
+host, appleworldwidedeveloper.sc.omtrdc.net, 🍏 苹果服务
+host, p-events-delivery.akamaized.net, 🍏 苹果服务
 host-suffix, apple, 🍏 苹果服务
-host-suffix, beatsstudiosite.com, 🍏 苹果服务
-host-suffix, beatsua.com, 🍏 苹果服务
+host-suffix, icloudbox.net, 🍏 苹果服务
+host-suffix, beatspascher.net, 🍏 苹果服务
 host-suffix, apple.be, 🍏 苹果服务
 host-suffix, apple.bg, 🍏 苹果服务
 host-suffix, apple.bs, 🍏 苹果服务
@@ -6013,44 +6013,40 @@ host-suffix, apple.ch, 🍏 苹果服务
 host-suffix, apple.cl, 🍏 苹果服务
 host-suffix, apple.cm, 🍏 苹果服务
 host-suffix, apple.co, 🍏 苹果服务
-host-suffix, wwwicloud.com, 🍏 苹果服务
-host-suffix, mylcloud.net, 🍏 苹果服务
-host-suffix, myicloud.net, 🍏 苹果服务
-host-suffix, me.com, 🍏 苹果服务
-host-suffix, ios-icloud.com, 🍏 苹果服务
-host-suffix, icloudsetup.com, 🍏 苹果服务
-host-suffix, icloudsecure.net, 🍏 苹果服务
-host-suffix, icloudos.net, 🍏 苹果服务
 host-suffix, apple.com, 🍏 苹果服务
-host-suffix, icloudos.de, 🍏 苹果服务
-host-suffix, cups.org, 🍏 苹果服务
-host-suffix, icloudo.net, 🍏 苹果服务
-host-suffix, icloudo.de, 🍏 苹果服务
-host-suffix, icloudo.com, 🍏 苹果服务
-host-suffix, icloudpay.net, 🍏 苹果服务
-host-suffix, icloudnet.net, 🍏 苹果服务
-host-suffix, icloudmusic.net, 🍏 苹果服务
-host-suffix, icloudmail.net, 🍏 苹果服务
-host-suffix, icloudhome.com, 🍏 苹果服务
-host-suffix, icloude.com, 🍏 苹果服务
-host-suffix, icloudbrowser.net, 🍏 苹果服务
-host-suffix, icloudbox.net, 🍏 苹果服务
-host-suffix, icloudads.net, 🍏 苹果服务
-host-suffix, icloud.vn, 🍏 苹果服务
-host-suffix, icloud.sk, 🍏 苹果服务
-host-suffix, icloud.si, 🍏 苹果服务
-host-suffix, icloud.se, 🍏 苹果服务
-host-suffix, icloud.ro, 🍏 苹果服务
-host-suffix, icloud.pt, 🍏 苹果服务
-host-suffix, icloud.org, 🍏 苹果服务
-host-suffix, icloud.om, 🍏 苹果服务
-host-suffix, icloud.lv, 🍏 苹果服务
-host-suffix, icloud.jp, 🍏 苹果服务
-host-suffix, icloud.is, 🍏 苹果服务
 host-suffix, apple.cz, 🍏 苹果服务
 host-suffix, apple.de, 🍏 苹果服务
 host-suffix, apple.dk, 🍏 苹果服务
 host-suffix, apple.ee, 🍏 苹果服务
+host-suffix, servicetalk.io, 🍏 苹果服务
+host-suffix, researchkit.tv, 🍏 苹果服务
+host-suffix, researchkit.org, 🍏 苹果服务
+host-suffix, researchkit.net, 🍏 苹果服务
+host-suffix, researchkit.hk, 🍏 苹果服务
+host-suffix, icloudhome.com, 🍏 苹果服务
+host-suffix, researchandcare.org, 🍏 苹果服务
+host-suffix, carekit.org, 🍏 苹果服务
+host-suffix, webkitgtk.org, 🍏 苹果服务
+host-suffix, apple-mapkit.com, 🍏 苹果服务
+host-suffix, macosforge.org, 🍏 苹果服务
+host-suffix, webkit.org, 🍏 苹果服务
+host-suffix, apple-cloudkit.com, 🍏 苹果服务
+host-suffix, macruby.org, 🍏 苹果服务
+host-suffix, foundationdb.org, 🍏 苹果服务
+host-suffix, calendarserver.org, 🍏 苹果服务
+host-suffix, wpewebkit.org, 🍏 苹果服务
+host-suffix, webobjects.com, 🍏 苹果服务
+host-suffix, appleswift.com, 🍏 苹果服务
+host-suffix, swift.org, 🍏 苹果服务
+host-suffix, cups.org, 🍏 苹果服务
+host-suffix, macruby.net, 🍏 苹果服务
+host-suffix, macruby.com, 🍏 苹果服务
+host-suffix, yourmonsterbeats.com, 🍏 苹果服务
+host-suffix, vipbeatsbydre.com, 🍏 苹果服务
+host-suffix, vip-beats.com, 🍏 苹果服务
+host-suffix, usa-beatsbydreheadphonesonsale.net, 🍏 苹果服务
+host-suffix, ubnw.net, 🍏 苹果服务
+host-suffix, topbeatsforsale.com, 🍏 苹果服务
 host-suffix, apple.es, 🍏 苹果服务
 host-suffix, apple.eu, 🍏 苹果服务
 host-suffix, apple.fi, 🍏 苹果服务
@@ -6072,7 +6068,11 @@ host-suffix, apple.lv, 🍏 苹果服务
 host-suffix, apple.me, 🍏 苹果服务
 host-suffix, apple.my, 🍏 苹果服务
 host-suffix, apple.net, 🍏 苹果服务
-host-suffix, icloud.ie, 🍏 苹果服务
+host-suffix, topbeatsdealer.com, 🍏 苹果服务
+host-suffix, topbeatsbydrdreoutlet.com, 🍏 苹果服务
+host-suffix, thebeatsheadphonesale.com, 🍏 苹果服务
+host-suffix, thebeatsbydre.net, 🍏 苹果服务
+host-suffix, thebeatsbydre.com, 🍏 苹果服务
 host-suffix, apple.nl, 🍏 苹果服务
 host-suffix, apple.no, 🍏 苹果服务
 host-suffix, apple.pk, 🍏 苹果服务
@@ -6099,7 +6099,7 @@ host-suffix, appe-store.com, 🍏 苹果服务
 host-suffix, appleappstore.net, 🍏 苹果服务
 host-suffix, appleappstore.tv, 🍏 苹果服务
 host-suffix, appsto.re, 🍏 苹果服务
-host-suffix, icloud.hu, 🍏 苹果服务
+host-suffix, the-monster-beats.com, 🍏 苹果服务
 host-suffix, appstore.hk, 🍏 苹果服务
 host-suffix, appstore.my, 🍏 苹果服务
 host-suffix, appstore.ph, 🍏 苹果服务
@@ -6121,7 +6121,7 @@ host-suffix, appleid.hamburg, 🍏 苹果服务
 host-suffix, appleid.hk, 🍏 苹果服务
 host-suffix, ids-apple.com, 🍏 苹果服务
 host-suffix, myappleid.com, 🍏 苹果服务
-host-suffix, icloud.fr, 🍏 苹果服务
+host-suffix, szcheapmonsterheadphones.com, 🍏 苹果服务
 host-suffix, apple.news, 🍏 苹果服务
 host-suffix, appleenews.com, 🍏 苹果服务
 host-suffix, applenews.berlin, 🍏 苹果服务
@@ -6144,8 +6144,8 @@ host-suffix, apple-pay.com, 🍏 苹果服务
 host-suffix, apple-pay.rs, 🍏 苹果服务
 host-suffix, apple-pay.wang, 🍏 苹果服务
 host-suffix, applepay.berlin, 🍏 苹果服务
-host-suffix, icloud.fi, 🍏 苹果服务
-host-suffix, icloud.ee, 🍏 苹果服务
+host-suffix, sverigebeatsbydrdre.com, 🍏 苹果服务
+host-suffix, sustainthesound.com, 🍏 苹果服务
 host-suffix, applepay.hamburg, 🍏 苹果服务
 host-suffix, applepay.hk, 🍏 苹果服务
 host-suffix, applepay.info, 🍏 苹果服务
@@ -6170,33 +6170,33 @@ host-suffix, applestore.bg, 🍏 苹果服务
 host-suffix, applestore.cc, 🍏 苹果服务
 host-suffix, applestore.ch, 🍏 苹果服务
 host-suffix, applestore.cm, 🍏 苹果服务
-host-suffix, icloud.de, 🍏 苹果服务
-host-suffix, icloud.com, 🍏 苹果服务
-host-suffix, icloud.ch, 🍏 苹果服务
-host-suffix, icloud-sandbox.com, 🍏 苹果服务
+host-suffix, studiobeatsbydrdre.com, 🍏 苹果服务
+host-suffix, straightouttasomewhere.com, 🍏 苹果服务
+host-suffix, solostudioksale.com, 🍏 苹果服务
+host-suffix, shopmonsterbeats.com, 🍏 苹果服务
 host-suffix, applestore.com, 🍏 苹果服务
-host-suffix, icloud-isupport.com, 🍏 苹果服务
-host-suffix, icloud-content.com, 🍏 苹果服务
-host-suffix, applemx-icloud.com, 🍏 苹果服务
-host-suffix, yourmonsterbeats.com, 🍏 苹果服务
-host-suffix, vipbeatsbydre.com, 🍏 苹果服务
-host-suffix, vip-beats.com, 🍏 苹果服务
-host-suffix, usa-beatsbydreheadphonesonsale.net, 🍏 苹果服务
-host-suffix, ubnw.net, 🍏 苹果服务
-host-suffix, topbeatsforsale.com, 🍏 苹果服务
-host-suffix, macruby.com, 🍏 苹果服务
-host-suffix, topbeatsbydrdreoutlet.com, 🍏 苹果服务
-host-suffix, thebeatsheadphonesale.com, 🍏 苹果服务
-host-suffix, thebeatsbydre.net, 🍏 苹果服务
-host-suffix, thebeatsbydre.com, 🍏 苹果服务
-host-suffix, the-monster-beats.com, 🍏 苹果服务
-host-suffix, szcheapmonsterheadphones.com, 🍏 苹果服务
+host-suffix, shopdrebeats.com, 🍏 苹果服务
+host-suffix, shopcustomizedbeats.com, 🍏 苹果服务
+host-suffix, shopbydre.com, 🍏 苹果服务
+host-suffix, shopbeatsdre.com, 🍏 苹果服务
+host-suffix, shop-headphones.net, 🍏 苹果服务
+host-suffix, saleblackfridaydrebeats.com, 🍏 苹果服务
+host-suffix, icloudbrowser.net, 🍏 苹果服务
+host-suffix, prostudiobeatscybersale.com, 🍏 苹果服务
+host-suffix, promonsterbeatsbydre.com, 🍏 苹果服务
+host-suffix, powerbeatsbydre.com, 🍏 苹果服务
+host-suffix, powerbeatsbydrdre.com, 🍏 苹果服务
+host-suffix, powerbeats2wireless.com, 🍏 苹果服务
+host-suffix, pillbeatsblackfridaysale.com, 🍏 苹果服务
+host-suffix, pascherbeatsmonster.com, 🍏 苹果服务
+host-suffix, outletbeatsshop.com, 🍏 苹果服务
+host-suffix, onsalekey.com, 🍏 苹果服务
 host-suffix, applestore.de, 🍏 苹果服务
 host-suffix, applestore.hk, 🍏 苹果服务
 host-suffix, applestore.kr, 🍏 苹果服务
 host-suffix, applestore.me, 🍏 苹果服务
 host-suffix, applestore.net, 🍏 苹果服务
-host-suffix, sverigebeatsbydrdre.com, 🍏 苹果服务
+host-suffix, onlinemonsterbeatsonsale.com, 🍏 苹果服务
 host-suffix, applestore.ph, 🍏 苹果服务
 host-suffix, applestore.qa, 🍏 苹果服务
 host-suffix, applestore.sg, 🍏 苹果服务
@@ -6207,7 +6207,7 @@ host-suffix, onlineapplestore.com, 🍏 苹果服务
 host-suffix, appletv.com, 🍏 苹果服务
 host-suffix, appletv.fr, 🍏 苹果服务
 host-suffix, appletv.wang, 🍏 苹果服务
-host-suffix, sustainthesound.com, 🍏 苹果服务
+host-suffix, onbeatsbydresale.com, 🍏 苹果服务
 host-suffix, applewatch.hk, 🍏 苹果服务
 host-suffix, applewatch.tv, 🍏 苹果服务
 host-suffix, applewatch.tw, 🍏 苹果服务
@@ -6217,7 +6217,7 @@ host-suffix, applewatchseries3.net, 🍏 苹果服务
 host-suffix, applewatchsport.com, 🍏 苹果服务
 host-suffix, i-book.com, 🍏 苹果服务
 host-suffix, i-book.net, 🍏 苹果服务
-host-suffix, studiobeatsbydrdre.com, 🍏 苹果服务
+host-suffix, officialheadphone.com, 🍏 苹果服务
 host-suffix, ibook.com, 🍏 苹果服务
 host-suffix, ibook.eu, 🍏 苹果服务
 host-suffix, ibook.net, 🍏 苹果服务
@@ -6228,7 +6228,7 @@ host-suffix, appleimac.com, 🍏 苹果服务
 host-suffix, imac-apple.com, 🍏 苹果服务
 host-suffix, imac-applecomputer.com, 🍏 苹果服务
 host-suffix, imac.co, 🍏 苹果服务
-host-suffix, straightouttasomewhere.com, 🍏 苹果服务
+host-suffix, officialdrdre.com, 🍏 苹果服务
 host-suffix, imac.com, 🍏 苹果服务
 host-suffix, imac.eu, 🍏 苹果服务
 host-suffix, imac.gr, 🍏 苹果服务
@@ -6243,15 +6243,15 @@ host-suffix, ebookforipad.com, 🍏 苹果服务
 host-suffix, euroipad.com, 🍏 苹果服务
 host-suffix, findmyipad.com, 🍏 苹果服务
 host-suffix, indiaipad.com, 🍏 苹果服务
-host-suffix, solostudioksale.com, 🍏 苹果服务
+host-suffix, officialbeatsbydrestore.com, 🍏 苹果服务
 host-suffix, ipad.de, 🍏 苹果服务
 host-suffix, ipad.host, 🍏 苹果服务
 host-suffix, ipad.wang, 🍏 苹果服务
 host-suffix, ipad3.com, 🍏 苹果服务
 host-suffix, ipadair.cl, 🍏 苹果服务
 host-suffix, ipadair.cm, 🍏 苹果服务
-host-suffix, shopmonsterbeats.com, 🍏 苹果服务
-host-suffix, shopdrebeats.com, 🍏 苹果服务
+host-suffix, officialbeatsbydreshop.com, 🍏 苹果服务
+host-suffix, newmonsterbeatsheadphones.com, 🍏 苹果服务
 host-suffix, ipadair.fr, 🍏 苹果服务
 host-suffix, ipadair.hk, 🍏 苹果服务
 host-suffix, ipadair.ie, 🍏 苹果服务
@@ -6259,7 +6259,7 @@ host-suffix, ipadair.jp, 🍏 苹果服务
 host-suffix, ipadair.tw, 🍏 苹果服务
 host-suffix, ipadaustralia.com, 🍏 苹果服务
 host-suffix, ipadmini.cm, 🍏 苹果服务
-host-suffix, shopcustomizedbeats.com, 🍏 苹果服务
+host-suffix, newmonst1erbeatsto1re.com, 🍏 苹果服务
 host-suffix, ipadmini.lk, 🍏 苹果服务
 host-suffix, ipadpro.buzz, 🍏 苹果服务
 host-suffix, ukipad.com, 🍏 苹果服务
@@ -6270,15 +6270,15 @@ host-suffix, ipod.ca, 🍏 苹果服务
 host-suffix, ipod.ch, 🍏 苹果服务
 host-suffix, ipod.cm, 🍏 苹果服务
 host-suffix, ipod.co, 🍏 苹果服务
-host-suffix, shopbydre.com, 🍏 苹果服务
-host-suffix, shopbeatsdre.com, 🍏 苹果服务
-host-suffix, shop-headphones.net, 🍏 苹果服务
+host-suffix, newestbeatsbydre.com, 🍏 苹果服务
+host-suffix, newdrediscount.com, 🍏 苹果服务
+host-suffix, newbeatsblackfriday.com, 🍏 苹果服务
 host-suffix, ipod.com, 🍏 苹果服务
-host-suffix, saleblackfridaydrebeats.com, 🍏 苹果服务
-host-suffix, salebeatslasteststyle4you.com, 🍏 苹果服务
-host-suffix, macruby.net, 🍏 苹果服务
-host-suffix, prostudiobeatscybersale.com, 🍏 苹果服务
-host-suffix, promonsterbeatsbydre.com, 🍏 苹果服务
+host-suffix, negoziomonsterbeats.com, 🍏 苹果服务
+host-suffix, negozimonsterbeats.com, 🍏 苹果服务
+host-suffix, icloude.com, 🍏 苹果服务
+host-suffix, namemybeats.com, 🍏 苹果服务
+host-suffix, myferrariheadphones.com, 🍏 苹果服务
 host-suffix, ipod.de, 🍏 苹果服务
 host-suffix, ipod.es, 🍏 苹果服务
 host-suffix, ipod.eu, 🍏 苹果服务
@@ -6299,9 +6299,9 @@ host-suffix, ipodnano.com, 🍏 苹果服务
 host-suffix, ipodnano.net, 🍏 苹果服务
 host-suffix, ipodprices.com, 🍏 苹果服务
 host-suffix, ipodrip.ca, 🍏 苹果服务
-host-suffix, powerbeatsbydre.com, 🍏 苹果服务
+host-suffix, mybeatscheapbydre.com, 🍏 苹果服务
 host-suffix, ipods.com, 🍏 苹果服务
-host-suffix, powerbeatsbydrdre.com, 🍏 苹果服务
+host-suffix, mybeatsbydreuk.com, 🍏 苹果服务
 host-suffix, ipodtouch.co, 🍏 苹果服务
 host-suffix, ipodtouch.com, 🍏 苹果服务
 host-suffix, myipod.net, 🍏 苹果服务
@@ -6333,26 +6333,26 @@ host-suffix, iphone-yh.com, 🍏 苹果服务
 host-suffix, iphone-zh.com, 🍏 苹果服务
 host-suffix, iphone.cm, 🍏 苹果服务
 host-suffix, iphone.com, 🍏 苹果服务
-host-suffix, powerbeats2wireless.com, 🍏 苹果服务
-host-suffix, pillbeatsblackfridaysale.com, 🍏 苹果服务
+host-suffix, mybeatsbydrestudio.com, 🍏 苹果服务
+host-suffix, ms4dre.com, 🍏 苹果服务
 host-suffix, iphone.es, 🍏 苹果服务
 host-suffix, iphone.host, 🍏 苹果服务
-host-suffix, pascherbeatsmonster.com, 🍏 苹果服务
+host-suffix, monstershopcheapbeats.net, 🍏 苹果服务
 host-suffix, iphone.pt, 🍏 苹果服务
 host-suffix, iphone.rs, 🍏 苹果服务
 host-suffix, iphone.ru, 🍏 苹果服务
 host-suffix, iphone.wang, 🍏 苹果服务
 host-suffix, iphone4.com, 🍏 苹果服务
-host-suffix, outletbeatsshop.com, 🍏 苹果服务
+host-suffix, monstersdebea.com, 🍏 苹果服务
 host-suffix, iphone4s.com, 🍏 苹果服务
 host-suffix, iphone5.com, 🍏 苹果服务
 host-suffix, iphone5casescovers.com, 🍏 苹果服务
 host-suffix, iphone5s5case.com, 🍏 苹果服务
-host-suffix, onsalekey.com, 🍏 苹果服务
+host-suffix, monstersbeatbydres.com, 🍏 苹果服务
 host-suffix, iphonecase5.com, 🍏 苹果服务
 host-suffix, iphonecases100.com, 🍏 苹果服务
 host-suffix, iphonecases5.com, 🍏 苹果服务
-host-suffix, onlinemonsterbeatsonsale.com, 🍏 苹果服务
+host-suffix, monsterheadphone.net, 🍏 苹果服务
 host-suffix, iphonecollcase.com, 🍏 苹果服务
 host-suffix, iphonefc.com, 🍏 苹果服务
 host-suffix, iphonegermany.com, 🍏 苹果服务
@@ -6375,11 +6375,11 @@ host-suffix, macbook.co, 🍏 苹果服务
 host-suffix, macbook.hk, 🍏 苹果服务
 host-suffix, macbook.tw, 🍏 苹果服务
 host-suffix, macbook.wang, 🍏 苹果服务
-host-suffix, onbeatsbydresale.com, 🍏 苹果服务
-host-suffix, officialheadphone.com, 🍏 苹果服务
+host-suffix, monsterdrebeats-usa.net, 🍏 苹果服务
+host-suffix, monsterdrebeats-usa.com, 🍏 苹果服务
 host-suffix, macbookair.com, 🍏 苹果服务
-host-suffix, officialdrdre.com, 🍏 苹果服务
-host-suffix, officialbeatsbydrestore.com, 🍏 苹果服务
+host-suffix, monsterdrebeats-canada.net, 🍏 苹果服务
+host-suffix, monstercheapbeatss.com, 🍏 苹果服务
 host-suffix, macbookair.es, 🍏 苹果服务
 host-suffix, macbookair.hk, 🍏 苹果服务
 host-suffix, macbookair.kr, 🍏 苹果服务
@@ -6387,7 +6387,7 @@ host-suffix, macbookair.jp, 🍏 苹果服务
 host-suffix, macbookair.net, 🍏 苹果服务
 host-suffix, macbookpro.co, 🍏 苹果服务
 host-suffix, macbookpro.com, 🍏 苹果服务
-host-suffix, officialbeatsbydreshop.com, 🍏 苹果服务
+host-suffix, monstercasquebeatspascher.net, 🍏 苹果服务
 host-suffix, macbookpro.net, 🍏 苹果服务
 host-suffix, macbookpro.us, 🍏 苹果服务
 host-suffix, macbookpros.com, 🍏 苹果服务
@@ -6401,13 +6401,13 @@ host-suffix, appledarwin.net, 🍏 苹果服务
 host-suffix, darwinsource.com, 🍏 苹果服务
 host-suffix, darwinsource.org, 🍏 苹果服务
 host-suffix, darwinsourcecode.com, 🍏 苹果服务
-host-suffix, newmonsterbeatsheadphones.com, 🍏 苹果服务
+host-suffix, monsterbydrebeat.com, 🍏 苹果服务
 host-suffix, macossierra.com, 🍏 苹果服务
 host-suffix, macosx.info, 🍏 苹果服务
 host-suffix, macosxlion.com, 🍏 苹果服务
 host-suffix, shazam.com, 🍏 苹果服务
-host-suffix, newmonst1erbeatsto1re.com, 🍏 苹果服务
-host-suffix, newestbeatsbydre.com, 🍏 苹果服务
+host-suffix, monsterbeatstudio.com, 🍏 苹果服务
+host-suffix, monsterbeatstienda.com, 🍏 苹果服务
 host-suffix, 5lml.com, 🍏 苹果服务
 host-suffix, a0pple.net, 🍏 苹果服务
 host-suffix, aapl.tw, 🍏 苹果服务
@@ -6442,28 +6442,28 @@ host-suffix, apple-usa.net, 🍏 苹果服务
 host-suffix, appleafrica.com, 🍏 苹果服务
 host-suffix, appleantilles.com, 🍏 苹果服务
 host-suffix, appleaustralia.com, 🍏 苹果服务
-host-suffix, newdrediscount.com, 🍏 苹果服务
-host-suffix, newbeatsblackfriday.com, 🍏 苹果服务
+host-suffix, monsterbeatstang.com, 🍏 苹果服务
+host-suffix, monsterbeatssydneyaustralia.com, 🍏 苹果服务
 host-suffix, applebk.net, 🍏 苹果服务
 host-suffix, applecarbon.com, 🍏 苹果服务
 host-suffix, applecard.tv, 🍏 苹果服务
-host-suffix, negoziomonsterbeats.com, 🍏 苹果服务
+host-suffix, monsterbeatsstore.com, 🍏 苹果服务
 host-suffix, applecentar.rs, 🍏 苹果服务
-host-suffix, negozimonsterbeats.com, 🍏 苹果服务
+host-suffix, monsterbeatsshops.net, 🍏 苹果服务
 host-suffix, applecentre.info, 🍏 苹果服务
-host-suffix, namemybeats.com, 🍏 苹果服务
+host-suffix, monsterbeatssales.com, 🍏 苹果服务
 host-suffix, applecom.com, 🍏 苹果服务
 host-suffix, applecomputer-imac.com, 🍏 苹果服务
-host-suffix, myferrariheadphones.com, 🍏 苹果服务
-host-suffix, mybeatscheapbydre.com, 🍏 苹果服务
+host-suffix, monsterbeatsru.com, 🍏 苹果服务
+host-suffix, monsterbeatspascher.net, 🍏 苹果服务
 host-suffix, applecomputer.com, 🍏 苹果服务
-host-suffix, mybeatsbydreuk.com, 🍏 苹果服务
-host-suffix, mybeatsbydrestudio.com, 🍏 苹果服务
+host-suffix, monsterbeatsoutlet.us, 🍏 苹果服务
+host-suffix, monsterbeatsonlinestoreuk.com, 🍏 苹果服务
 host-suffix, applecomputer.hu, 🍏 苹果服务
 host-suffix, applecomputer.kr, 🍏 苹果服务
 host-suffix, applecomputerimac.com, 🍏 苹果服务
 host-suffix, applecomputerinc.info, 🍏 苹果服务
-host-suffix, ms4dre.com, 🍏 苹果服务
+host-suffix, monsterbeatsok.com, 🍏 苹果服务
 host-suffix, applecoronavirus.com, 🍏 苹果服务
 host-suffix, appleexpo.eu, 🍏 苹果服务
 host-suffix, appleexpo.info, 🍏 苹果服务
@@ -6473,21 +6473,21 @@ host-suffix, applefinalcutproworld.com, 🍏 苹果服务
 host-suffix, applefinalcutproworld.net, 🍏 苹果服务
 host-suffix, applefinalcutproworld.org, 🍏 苹果服务
 host-suffix, applehongkong.com, 🍏 苹果服务
-host-suffix, monstershopcheapbeats.net, 🍏 苹果服务
+host-suffix, monsterbeatsnegozi.net, 🍏 苹果服务
 host-suffix, appleinclegal.com, 🍏 苹果服务
 host-suffix, appleipodsettlement.com, 🍏 苹果服务
 host-suffix, appleiservices.com, 🍏 苹果服务
 host-suffix, applelink.com, 🍏 苹果服务
 host-suffix, applemagickeyboard.com, 🍏 苹果服务
-host-suffix, monstersdebea.com, 🍏 苹果服务
+host-suffix, monsterbeatsmall.com, 🍏 苹果服务
 host-suffix, applemasters.info, 🍏 苹果服务
 host-suffix, appleonline.com, 🍏 苹果服务
 host-suffix, appleonline.net, 🍏 苹果服务
 host-suffix, appleoriginalproductions.com, 🍏 苹果服务
 host-suffix, appleos.tv, 🍏 苹果服务
 host-suffix, applepencil.net, 🍏 苹果服务
-host-suffix, monstersbeatbydres.com, 🍏 苹果服务
-host-suffix, monsterheadphone.net, 🍏 苹果服务
+host-suffix, monsterbeatsitaly.com, 🍏 苹果服务
+host-suffix, monsterbeatshere.com, 🍏 苹果服务
 host-suffix, applereach.com, 🍏 苹果服务
 host-suffix, applereach.net, 🍏 苹果服务
 host-suffix, apples-msk.ru, 🍏 苹果服务
@@ -6495,7 +6495,7 @@ host-suffix, appleschoolcontent.com, 🍏 苹果服务
 host-suffix, applescreensavers.com, 🍏 苹果服务
 host-suffix, applescript.info, 🍏 苹果服务
 host-suffix, appleshare.info, 🍏 苹果服务
-host-suffix, monsterdrebeats-usa.net, 🍏 苹果服务
+host-suffix, monsterbeatsheadphones.net, 🍏 苹果服务
 host-suffix, applesurveys.com, 🍏 苹果服务
 host-suffix, appletaiwan.com, 🍏 苹果服务
 host-suffix, appletips.net, 🍏 苹果服务
@@ -6547,7 +6547,7 @@ host-suffix, dvdstudiopro.us, 🍏 苹果服务
 host-suffix, earpod.net, 🍏 苹果服务
 host-suffix, ecgapp.net, 🍏 苹果服务
 host-suffix, edu-research.org, 🍏 苹果服务
-host-suffix, monsterdrebeats-usa.com, 🍏 苹果服务
+host-suffix, monsterbeatsheadphone.com, 🍏 苹果服务
 host-suffix, emac.in, 🍏 苹果服务
 host-suffix, emagic.de, 🍏 苹果服务
 host-suffix, eworld.com, 🍏 苹果服务
@@ -6561,10 +6561,10 @@ host-suffix, firewire.cl, 🍏 苹果服务
 host-suffix, firewire.eu, 🍏 苹果服务
 host-suffix, geoport.com, 🍏 苹果服务
 host-suffix, hopstop.tv, 🍏 苹果服务
-host-suffix, monsterdrebeats-canada.net, 🍏 苹果服务
+host-suffix, monsterbeatsforsale.com, 🍏 苹果服务
 host-suffix, idvd.eu, 🍏 苹果服务
 host-suffix, ikids.com, 🍏 苹果服务
-host-suffix, monstercheapbeatss.com, 🍏 苹果服务
+host-suffix, monsterbeatsfinland.com, 🍏 苹果服务
 host-suffix, ilife.eu, 🍏 苹果服务
 host-suffix, ilife.gr, 🍏 苹果服务
 host-suffix, ilife.wang, 🍏 苹果服务
@@ -6582,10 +6582,10 @@ host-suffix, jetfuelapp.com, 🍏 苹果服务
 host-suffix, jetfuelapps.com, 🍏 苹果服务
 host-suffix, latticedata.com, 🍏 苹果服务
 host-suffix, livephotos.tv, 🍏 苹果服务
-host-suffix, monstercasquebeatspascher.net, 🍏 苹果服务
+host-suffix, monsterbeatsfactory.net, 🍏 苹果服务
 host-suffix, mac-mini.com, 🍏 苹果服务
 host-suffix, mac.com, 🍏 苹果服务
-host-suffix, monsterbydrebeat.com, 🍏 苹果服务
+host-suffix, monsterbeatsdrdrecheap.com, 🍏 苹果服务
 host-suffix, mac.eu, 🍏 苹果服务
 host-suffix, mac.rs, 🍏 苹果服务
 host-suffix, macappsto.re, 🍏 苹果服务
@@ -6600,7 +6600,7 @@ host-suffix, macpazar.com, 🍏 苹果服务
 host-suffix, macreach.com, 🍏 苹果服务
 host-suffix, macreach.net, 🍏 苹果服务
 host-suffix, mobileme.dk, 🍏 苹果服务
-host-suffix, monsterbeatstudio.com, 🍏 苹果服务
+host-suffix, monsterbeatscommunity.com, 🍏 苹果服务
 host-suffix, mzstatic.com, 🍏 苹果服务
 host-suffix, newton.com, 🍏 苹果服务
 host-suffix, next.com, 🍏 苹果服务
@@ -6610,7 +6610,7 @@ host-suffix, pullstring.net, 🍏 苹果服务
 host-suffix, quatrowireless.com, 🍏 苹果服务
 host-suffix, quicktime.cc, 🍏 苹果服务
 host-suffix, quicktime.com, 🍏 苹果服务
-host-suffix, monsterbeatstienda.com, 🍏 苹果服务
+host-suffix, monsterbeatscasques.com, 🍏 苹果服务
 host-suffix, quicktime.eu, 🍏 苹果服务
 host-suffix, quicktime.net, 🍏 苹果服务
 host-suffix, quicktime.tv, 🍏 苹果服务
@@ -6624,7 +6624,7 @@ host-suffix, touchid.wang, 🍏 苹果服务
 host-suffix, tracking-location.com, 🍏 苹果服务
 host-suffix, truedepth3d.com, 🍏 苹果服务
 host-suffix, tryrating.com, 🍏 苹果服务
-host-suffix, monsterbeatstang.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydreshop.com, 🍏 苹果服务
 host-suffix, webobjects.de, 🍏 苹果服务
 host-suffix, webobjects.eu, 🍏 苹果服务
 host-suffix, webobjects.net, 🍏 苹果服务
@@ -6641,7 +6641,77 @@ host-suffix, xn--gtvz22d.xn--hxt814e, 🍏 苹果服务
 host-suffix, xn--hxtr4rozx.xn--czr694b, 🍏 苹果服务
 host-suffix, xn--kput3imi374g.xn--hxt814e, 🍏 苹果服务
 host-suffix, xn--ruq8a011kt6y.xn--hxt814e, 🍏 苹果服务
-host-suffix, monsterbeatssydneyaustralia.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydres.com, 🍏 苹果服务
+host-suffix, applepodcasts.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydrenew.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydrefactory.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydrebilligde.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydreaustraliacheap.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydre2015.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydre-usa.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydre-nz.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydrdrestudio.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydrdrecanada.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydrdre-usa.com, 🍏 苹果服务
+host-suffix, monsterbeatsbydrdre-nz.com, 🍏 苹果服务
+host-suffix, monsterbeatsau.com, 🍏 苹果服务
+host-suffix, monsterbeatssalg.com, 🍏 苹果服务
+host-suffix, monsterbeatsalestore.com, 🍏 苹果服务
+host-suffix, monsterbeatsale.com, 🍏 苹果服务
+host-suffix, monsterbeats8beatsbydre.com, 🍏 苹果服务
+host-suffix, monsterbeats365buy.com, 🍏 苹果服务
+host-suffix, monsterbeats-solo.net, 🍏 苹果服务
+host-suffix, monsterbeats-solo.com, 🍏 苹果服务
+host-suffix, monsterbeats-onsale.com, 🍏 苹果服务
+host-suffix, monsterbeats-headphone.com, 🍏 苹果服务
+host-suffix, monsterbeats-cheap.com, 🍏 苹果服务
+host-suffix, applemx-icloud.com, 🍏 苹果服务
+host-suffix, icloud-content.com, 🍏 苹果服务
+host-suffix, icloud-isupport.com, 🍏 苹果服务
+host-suffix, icloud-sandbox.com, 🍏 苹果服务
+host-suffix, icloud.ch, 🍏 苹果服务
+host-suffix, icloud.com, 🍏 苹果服务
+host-suffix, icloud.de, 🍏 苹果服务
+host-suffix, icloud.ee, 🍏 苹果服务
+host-suffix, icloud.fi, 🍏 苹果服务
+host-suffix, icloud.fr, 🍏 苹果服务
+host-suffix, icloud.hu, 🍏 苹果服务
+host-suffix, icloud.ie, 🍏 苹果服务
+host-suffix, icloud.is, 🍏 苹果服务
+host-suffix, icloud.jp, 🍏 苹果服务
+host-suffix, icloud.lv, 🍏 苹果服务
+host-suffix, icloud.om, 🍏 苹果服务
+host-suffix, icloud.org, 🍏 苹果服务
+host-suffix, icloud.pt, 🍏 苹果服务
+host-suffix, icloud.ro, 🍏 苹果服务
+host-suffix, icloud.se, 🍏 苹果服务
+host-suffix, icloud.si, 🍏 苹果服务
+host-suffix, icloud.sk, 🍏 苹果服务
+host-suffix, icloud.vn, 🍏 苹果服务
+host-suffix, icloudads.net, 🍏 苹果服务
+host-suffix, apple.ae, 🍏 苹果服务
+host-suffix, salebeatslasteststyle4you.com, 🍏 苹果服务
+host-suffix, monster-beats-headphones.com, 🍏 苹果服务
+host-suffix, monster-beats-by-dr-dre.com, 🍏 苹果服务
+host-suffix, icloudmail.net, 🍏 苹果服务
+host-suffix, icloudmusic.net, 🍏 苹果服务
+host-suffix, icloudnet.net, 🍏 苹果服务
+host-suffix, icloudpay.net, 🍏 苹果服务
+host-suffix, icloudo.com, 🍏 苹果服务
+host-suffix, icloudo.de, 🍏 苹果服务
+host-suffix, icloudo.net, 🍏 苹果服务
+host-suffix, icloudos.de, 🍏 苹果服务
+host-suffix, icloudos.net, 🍏 苹果服务
+host-suffix, icloudsecure.net, 🍏 苹果服务
+host-suffix, icloudsetup.com, 🍏 苹果服务
+host-suffix, ios-icloud.com, 🍏 苹果服务
+host-suffix, me.com, 🍏 苹果服务
+host-suffix, myicloud.net, 🍏 苹果服务
+host-suffix, mylcloud.net, 🍏 苹果服务
+host-suffix, wwwicloud.com, 🍏 苹果服务
+host-suffix, monbeats2013.com, 🍏 苹果服务
+host-suffix, mmonsterheadphones.net, 🍏 苹果服务
+host-suffix, mbeats-tech.com, 🍏 苹果服务
 host-suffix, itunes.hk, 🍏 苹果服务
 host-suffix, ituneslogin.net, 🍏 苹果服务
 host-suffix, 12diasderegalosdeitunes.co, 🍏 苹果服务
@@ -6680,44 +6750,16 @@ host-suffix, itunesradio.rio, 🍏 苹果服务
 host-suffix, itunesmatch.com, 🍏 苹果服务
 host-suffix, itunesparty.com, 🍏 苹果服务
 host-suffix, itunesradio.com, 🍏 苹果服务
-host-suffix, monsterbeatsstore.com, 🍏 苹果服务
-host-suffix, monsterbeatsshops.net, 🍏 苹果服务
-host-suffix, monsterbeatssales.com, 🍏 苹果服务
-host-suffix, monsterbeatsru.com, 🍏 苹果服务
-host-suffix, monsterbeatspascher.net, 🍏 苹果服务
-host-suffix, monsterbeatsoutlet.us, 🍏 苹果服务
-host-suffix, monsterbeatsonlinestoreuk.com, 🍏 苹果服务
-host-suffix, monsterbeatsok.com, 🍏 苹果服务
-host-suffix, monsterbeatsnegozi.net, 🍏 苹果服务
-host-suffix, monsterbeatsmall.com, 🍏 苹果服务
-host-suffix, topbeatsdealer.com, 🍏 苹果服务
-host-suffix, monsterbeatsitaly.com, 🍏 苹果服务
-host-suffix, monsterbeatshere.com, 🍏 苹果服务
-host-suffix, swift.org, 🍏 苹果服务
-host-suffix, appleswift.com, 🍏 苹果服务
-host-suffix, webobjects.com, 🍏 苹果服务
-host-suffix, wpewebkit.org, 🍏 苹果服务
-host-suffix, calendarserver.org, 🍏 苹果服务
-host-suffix, foundationdb.org, 🍏 苹果服务
-host-suffix, macruby.org, 🍏 苹果服务
-host-suffix, apple-cloudkit.com, 🍏 苹果服务
-host-suffix, webkit.org, 🍏 苹果服务
-host-suffix, macosforge.org, 🍏 苹果服务
-host-suffix, apple-mapkit.com, 🍏 苹果服务
-host-suffix, webkitgtk.org, 🍏 苹果服务
-host-suffix, carekit.org, 🍏 苹果服务
-host-suffix, researchandcare.org, 🍏 苹果服务
-host-suffix, researchkit.hk, 🍏 苹果服务
-host-suffix, researchkit.net, 🍏 苹果服务
-host-suffix, researchkit.org, 🍏 苹果服务
-host-suffix, researchkit.tv, 🍏 苹果服务
-host-suffix, servicetalk.io, 🍏 苹果服务
-host-suffix, monsterbeatsheadphones.net, 🍏 苹果服务
-host-suffix, monsterbeatsheadphone.com, 🍏 苹果服务
-host-suffix, monsterbeatsforsale.com, 🍏 苹果服务
-host-suffix, monsterbeatsfinland.com, 🍏 苹果服务
-host-suffix, monsterbeatsfactory.net, 🍏 苹果服务
-host-suffix, monsterbeatsdrdrecheap.com, 🍏 苹果服务
+host-suffix, mairbeats.com, 🍏 苹果服务
+host-suffix, lovemarca.com, 🍏 苹果服务
+host-suffix, lovebeatsdr.com, 🍏 苹果服务
+host-suffix, kobbeatssbydredk.com, 🍏 苹果服务
+host-suffix, jkbeats.com, 🍏 苹果服务
+host-suffix, italiabeatsbydrdre.com, 🍏 苹果服务
+host-suffix, ioffergift.com, 🍏 苹果服务
+host-suffix, imonsterbeats.com, 🍏 苹果服务
+host-suffix, ibeatsbydre.com, 🍏 苹果服务
+host-suffix, ibeatsbydre.cc, 🍏 苹果服务
 host-suffix, applemusic.berlin, 🍏 苹果服务
 host-suffix, applemusic.co, 🍏 苹果服务
 host-suffix, applemusic.com, 🍏 苹果服务
@@ -6727,32 +6769,9 @@ host-suffix, applemusicconnect.com, 🍏 苹果服务
 host-suffix, applemusicfestival.com, 🍏 苹果服务
 host-suffix, musickit.net, 🍏 苹果服务
 host-suffix, wwwapplemusic.com, 🍏 苹果服务
-host-suffix, monsterbeatscommunity.com, 🍏 苹果服务
-host-suffix, monsterbeatscasques.com, 🍏 苹果服务
-host-suffix, applepodcasts.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydreshop.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydres.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydrenew.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydrefactory.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydrebilligde.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydreaustraliacheap.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydre2015.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydre-usa.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydre-nz.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydrdrestudio.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydrdrecanada.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydrdre-usa.com, 🍏 苹果服务
-host-suffix, monsterbeatsbydrdre-nz.com, 🍏 苹果服务
-host-suffix, monsterbeatsau.com, 🍏 苹果服务
-host-suffix, monsterbeatssalg.com, 🍏 苹果服务
-host-suffix, monsterbeatsalestore.com, 🍏 苹果服务
-host-suffix, monsterbeatsale.com, 🍏 苹果服务
-host-suffix, monsterbeats8beatsbydre.com, 🍏 苹果服务
-host-suffix, monsterbeats365buy.com, 🍏 苹果服务
-host-suffix, monsterbeats-solo.net, 🍏 苹果服务
-host-suffix, monsterbeats-solo.com, 🍏 苹果服务
-host-suffix, monsterbeats-onsale.com, 🍏 苹果服务
-host-suffix, monsterbeats-headphone.com, 🍏 苹果服务
+host-suffix, ibeats-uk.com, 🍏 苹果服务
+host-suffix, hotmonsterbeats.com, 🍏 苹果服务
+host-suffix, hotbeatsonsale.com, 🍏 苹果服务
 host-suffix, 100beatscheap.com, 🍏 苹果服务
 host-suffix, 1monsterbeatsbydreus.com, 🍏 苹果服务
 host-suffix, 2013beatsbydrdreonline.com, 🍏 苹果服务
@@ -7016,7 +7035,7 @@ host-suffix, beatsoutletanytime.com, 🍏 苹果服务
 host-suffix, beatsoutletonlines.com, 🍏 苹果服务
 host-suffix, beatspascher-bydre.com, 🍏 苹果服务
 host-suffix, beatspascher-fr.net, 🍏 苹果服务
-host-suffix, beatspascher.net, 🍏 苹果服务
+host-suffix, apple.at, 🍏 苹果服务
 host-suffix, beatspaschers.net, 🍏 苹果服务
 host-suffix, beatspillnewcolor.com, 🍏 苹果服务
 host-suffix, beatspills.com, 🍏 苹果服务
@@ -7033,9 +7052,9 @@ host-suffix, beatsshopstore.com, 🍏 苹果服务
 host-suffix, beatssingapores.com, 🍏 苹果服务
 host-suffix, beatssingaporeshop.com, 🍏 苹果服务
 host-suffix, beatsstudiohodetelefoner.com, 🍏 苹果服务
-host-suffix, apple.ae, 🍏 苹果服务
+host-suffix, beatsstudiosite.com, 🍏 苹果服务
 host-suffix, beatstoreusa.com, 🍏 苹果服务
-host-suffix, apple.at, 🍏 苹果服务
+host-suffix, beatsua.com, 🍏 苹果服务
 host-suffix, beatswholesale.us, 🍏 苹果服务
 host-suffix, beatswirelesscheap.com, 🍏 苹果服务
 host-suffix, beatswirelesscuffie.com, 🍏 苹果服务
@@ -7203,30 +7222,9 @@ host-suffix, headphonesretailer.com, 🍏 苹果服务
 host-suffix, hellokittybeats.com, 🍏 苹果服务
 host-suffix, highbolt.net, 🍏 苹果服务
 host-suffix, highdefinitionbeatsbydre.com, 🍏 苹果服务
-host-suffix, hotbeatsonsale.com, 🍏 苹果服务
-host-suffix, hotmonsterbeats.com, 🍏 苹果服务
-host-suffix, ibeats-uk.com, 🍏 苹果服务
-host-suffix, ibeatsbydre.cc, 🍏 苹果服务
-host-suffix, ibeatsbydre.com, 🍏 苹果服务
-host-suffix, imonsterbeats.com, 🍏 苹果服务
-host-suffix, ioffergift.com, 🍏 苹果服务
-host-suffix, italiabeatsbydrdre.com, 🍏 苹果服务
-host-suffix, jkbeats.com, 🍏 苹果服务
-host-suffix, kobbeatssbydredk.com, 🍏 苹果服务
-host-suffix, lovebeatsdr.com, 🍏 苹果服务
-host-suffix, lovemarca.com, 🍏 苹果服务
-host-suffix, mairbeats.com, 🍏 苹果服务
-host-suffix, mbeats-tech.com, 🍏 苹果服务
-host-suffix, mmonsterheadphones.net, 🍏 苹果服务
-host-suffix, monbeats2013.com, 🍏 苹果服务
-host-suffix, monster-beats-by-dr-dre.com, 🍏 苹果服务
-host-suffix, monster-beats-headphones.com, 🍏 苹果服务
-host-suffix, monsterbeats-cheap.com, 🍏 苹果服务
-host-suffix, applemalaysia.com.my, 🍏 苹果服务
-host-suffix, iphone.net.gr, 🍏 苹果服务
-host-suffix, applemusic.com.au, 🍏 苹果服务
-host-suffix, iphone4.com.br, 🍏 苹果服务
 host-suffix, ipod.com.hk, 🍏 苹果服务
+host-suffix, applecomputer.com.tw, 🍏 苹果服务
+host-suffix, applemusic.com.au, 🍏 苹果服务
 host-suffix, 12diasderegalosdeitunes.co.cr, 🍏 苹果服务
 host-suffix, 12diasderegalosdeitunes.co.ni, 🍏 苹果服务
 host-suffix, 12diasderegalosdeitunes.co.ve, 🍏 苹果服务
@@ -7235,6 +7233,9 @@ host-suffix, 12diasderegalosdeitunes.com.hn, 🍏 苹果服务
 host-suffix, 12diasderegalosdeitunes.com.ve, 🍏 苹果服务
 host-suffix, 12diasderegalosdeitunes.com.ni, 🍏 苹果服务
 host-suffix, itunes.co.th, 🍏 苹果服务
+host-suffix, apple.co.nz, 🍏 苹果服务
+host-suffix, ipodshop.com.au, 🍏 苹果服务
+host-suffix, iphone.com.au, 🍏 苹果服务
 host-suffix, webobjects.co.uk, 🍏 苹果服务
 host-suffix, quicktime.com.au, 🍏 苹果服务
 host-suffix, mr-apple.com.tw, 🍏 苹果服务
@@ -7246,18 +7247,18 @@ host-suffix, emac.co.in, 🍏 苹果服务
 host-suffix, appleshop.co.uk, 🍏 苹果服务
 host-suffix, applepremiumresellers.com.au, 🍏 苹果服务
 host-suffix, applepremiumreseller.com.au, 🍏 苹果服务
-host-suffix, applestore.com.pl, 🍏 苹果服务
+host-suffix, applemalaysia.com.my, 🍏 苹果服务
 host-suffix, applehongkong.com.hk, 🍏 苹果服务
 host-suffix, applecomputers.co.nz, 🍏 苹果服务
-host-suffix, applecomputer.com.tw, 🍏 苹果服务
+host-suffix, applestore.com.jo, 🍏 苹果服务
 host-suffix, applecomputer.com.hk, 🍏 苹果服务
 host-suffix, applecomputer.co.nz, 🍏 苹果服务
 host-suffix, applecomputer.co.in, 🍏 苹果服务
 host-suffix, appleclub.com.hk, 🍏 苹果服务
 host-suffix, applecentre.com.au, 🍏 苹果服务
+host-suffix, applecentar.co.rs, 🍏 苹果服务
 host-suffix, appleaustralia.net.au, 🍏 苹果服务
 host-suffix, appleaustralia.com.au, 🍏 苹果服务
-host-suffix, 1to1conference.com.au, 🍏 苹果服务
 host-suffix, 1to1computing.com.au, 🍏 苹果服务
 host-suffix, macos.com.au, 🍏 苹果服务
 host-suffix, macbookpro.com.au, 🍏 苹果服务
@@ -7267,12 +7268,11 @@ host-suffix, macbookair.co.uk, 🍏 苹果服务
 host-suffix, macbookair.co.kr, 🍏 苹果服务
 host-suffix, iphoneclaro.com.br, 🍏 苹果服务
 host-suffix, iphoneacessorios.com.br, 🍏 苹果服务
-host-suffix, apple.com.au, 🍏 苹果服务
-host-suffix, applecentar.co.rs, 🍏 苹果服务
-host-suffix, ipad.co.kr, 🍏 苹果服务
-host-suffix, ipodshop.com.au, 🍏 苹果服务
-host-suffix, ipodrocks.com.au, 🍏 苹果服务
-host-suffix, ipod.com.tw, 🍏 苹果服务
+host-suffix, iphone4.com.br, 🍏 苹果服务
+host-suffix, iphone.net.gr, 🍏 苹果服务
+host-suffix, iphone.com.gr, 🍏 苹果服务
+host-suffix, 1to1conference.com.au, 🍏 苹果服务
+host-suffix, apple-watch.com.ru, 🍏 苹果服务
 host-suffix, ipod.com.sg, 🍏 苹果服务
 host-suffix, ipod.com.fr, 🍏 苹果服务
 host-suffix, ipod.com.au, 🍏 苹果服务
@@ -7282,20 +7282,20 @@ host-suffix, ipod.co.nz, 🍏 苹果服务
 host-suffix, ipadmini.com.lk, 🍏 苹果服务
 host-suffix, ipadair.com.es, 🍏 苹果服务
 host-suffix, ipadair.com.br, 🍏 苹果服务
-host-suffix, iphone.com.au, 🍏 苹果服务
+host-suffix, ipad.co.kr, 🍏 苹果服务
 host-suffix, imac.co.nz, 🍏 苹果服务
 host-suffix, ibook.co.nz, 🍏 苹果服务
-host-suffix, apple-watch.com.ru, 🍏 苹果服务
+host-suffix, ipod.com.tw, 🍏 苹果服务
 host-suffix, applestore.net.gr, 🍏 苹果服务
 host-suffix, applestore.com.tw, 🍏 苹果服务
 host-suffix, applestore.com.sn, 🍏 苹果服务
 host-suffix, applestore.com.ru, 🍏 苹果服务
 host-suffix, applestore.com.ro, 🍏 苹果服务
 host-suffix, applestore.com.pt, 🍏 苹果服务
-host-suffix, iphone.com.gr, 🍏 苹果服务
+host-suffix, applestore.com.pl, 🍏 苹果服务
 host-suffix, applestore.com.ph, 🍏 苹果服务
 host-suffix, applestore.com.my, 🍏 苹果服务
-host-suffix, applestore.com.jo, 🍏 苹果服务
+host-suffix, ipodrocks.com.au, 🍏 苹果服务
 host-suffix, applestore.com.hr, 🍏 苹果服务
 host-suffix, applestore.com.hk, 🍏 苹果服务
 host-suffix, applestore.com.gr, 🍏 苹果服务
@@ -7335,10 +7335,10 @@ host-suffix, apple.com.de, 🍏 苹果服务
 host-suffix, apple.com.co, 🍏 苹果服务
 host-suffix, apple.com.br, 🍏 苹果服务
 host-suffix, apple.com.bo, 🍏 苹果服务
+host-suffix, apple.com.au, 🍏 苹果服务
 host-suffix, apple.com.af, 🍏 苹果服务
 host-suffix, apple.co.uk, 🍏 苹果服务
 host-suffix, apple.co.th, 🍏 苹果服务
-host-suffix, apple.co.nz, 🍏 苹果服务
 host-suffix, apple.co.mz, 🍏 苹果服务
 host-suffix, apple.co.kr, 🍏 苹果服务
 host-suffix, apple.co.jp, 🍏 苹果服务
@@ -7555,6 +7555,15 @@ host-suffix, api-adservices.apple.com, 🍏 苹果服务
 host-suffix, iadsdk.apple.com, 🍏 苹果服务
 host-suffix, iad.apple.com, 🍏 苹果服务
 host-suffix, qwapi.com, 🍏 苹果服务
+host, amp-api.podcasts.apple.com, 🍏 苹果服务
+host, podcasts.apple.com, 🍏 苹果服务
+host-suffix, apple-icloud.cn, 🍏 苹果服务
+host-suffix, appleicloud.cn, 🍏 苹果服务
+host-suffix, icloud-apple.cn, 🍏 苹果服务
+host-suffix, icloud-content.com.cn, 🍏 苹果服务
+host-suffix, icloud.com.cn, 🍏 苹果服务
+host-suffix, icloud.net.cn, 🍏 苹果服务
+host-suffix, icloudapple.cn, 🍏 苹果服务
 host-suffix, apple-itunes.cn, 🍏 苹果服务
 host-suffix, itunes-apple.cn, 🍏 苹果服务
 host-suffix, itunesapple.cn, 🍏 苹果服务
@@ -7606,20 +7615,6 @@ host, itunes-apple.com.akadns.net, 🍏 苹果服务
 host, itunes.apple.com, 🍏 苹果服务
 host, itunesconnect.apple.com, 🍏 苹果服务
 host, osxapps.itunes.g.aaplimg.com, 🍏 苹果服务
-host, cdn.apple-mapkit.com, 🍏 苹果服务
-host, cdn1.apple-mapkit.com, 🍏 苹果服务
-host, cdn2.apple-mapkit.com, 🍏 苹果服务
-host, cdn3.apple-mapkit.com, 🍏 苹果服务
-host, cdn4.apple-mapkit.com, 🍏 苹果服务
-host, cdn-cn.apple-mapkit.com, 🍏 苹果服务
-host, cdn-cn1.apple-mapkit.com, 🍏 苹果服务
-host, cdn-cn2.apple-mapkit.com, 🍏 苹果服务
-host, cdn-cn3.apple-mapkit.com, 🍏 苹果服务
-host, cdn-cn4.apple-mapkit.com, 🍏 苹果服务
-host-suffix, researchkit.cn, 🍏 苹果服务
-host-suffix, researchkit.com.cn, 🍏 苹果服务
-host-suffix, swiftui.cn, 🍏 苹果服务
-host-suffix, swiftui.com.cn, 🍏 苹果服务
 host, amp-api-edge.music.apple.com, 🍏 苹果服务
 host, amp-api.music.apple.com, 🍏 苹果服务
 host, js-cdn.music.apple.com, 🍏 苹果服务
@@ -7627,8 +7622,6 @@ host, music.apple.com, 🍏 苹果服务
 host, musicstatus.music.apple.com, 🍏 苹果服务
 host, play.music.apple.com, 🍏 苹果服务
 host, speedysub.music.apple.com, 🍏 苹果服务
-host, amp-api.podcasts.apple.com, 🍏 苹果服务
-host, podcasts.apple.com, 🍏 苹果服务
 host, certs-lb.apple.com.akadns.net, 🍏 苹果服务
 host, certs.apple.com, 🍏 苹果服务
 host, crl-lb.apple.com.akadns.net, 🍏 苹果服务
@@ -7644,13 +7637,20 @@ host-suffix, beats4.cn, 🍏 苹果服务
 host-suffix, beatsbydre.com, 🍏 苹果服务
 host-suffix, beatsbydre.com.cn, 🍏 苹果服务
 host-suffix, beatsep.cn, 🍏 苹果服务
-host-suffix, apple-icloud.cn, 🍏 苹果服务
-host-suffix, appleicloud.cn, 🍏 苹果服务
-host-suffix, icloud-apple.cn, 🍏 苹果服务
-host-suffix, icloud-content.com.cn, 🍏 苹果服务
-host-suffix, icloud.com.cn, 🍏 苹果服务
-host-suffix, icloud.net.cn, 🍏 苹果服务
-host-suffix, icloudapple.cn, 🍏 苹果服务
+host, cdn.apple-mapkit.com, 🍏 苹果服务
+host, cdn1.apple-mapkit.com, 🍏 苹果服务
+host, cdn2.apple-mapkit.com, 🍏 苹果服务
+host, cdn3.apple-mapkit.com, 🍏 苹果服务
+host, cdn4.apple-mapkit.com, 🍏 苹果服务
+host, cdn-cn.apple-mapkit.com, 🍏 苹果服务
+host, cdn-cn1.apple-mapkit.com, 🍏 苹果服务
+host, cdn-cn2.apple-mapkit.com, 🍏 苹果服务
+host, cdn-cn3.apple-mapkit.com, 🍏 苹果服务
+host, cdn-cn4.apple-mapkit.com, 🍏 苹果服务
+host-suffix, researchkit.cn, 🍏 苹果服务
+host-suffix, researchkit.com.cn, 🍏 苹果服务
+host-suffix, swiftui.cn, 🍏 苹果服务
+host-suffix, swiftui.com.cn, 🍏 苹果服务
 # amazon
 host, d1v5ir2lpwr8os.cloudfront.net, 🛒 海淘购物
 host, d22qjgkvxw22r6.cloudfront.net, 🛒 海淘购物
